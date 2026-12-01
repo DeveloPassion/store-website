@@ -1,3 +1,8 @@
+## [1.84.0](https://github.com/DeveloPassion/store-website/compare/1.83.0...1.84.0) (2026-12-01)
+
+### Features
+
+* **website:** end the Black Friday 2026 promotion ([9c79e9b](https://github.com/DeveloPassion/store-website/commit/9c79e9b477496716c39e2f7abf2cea70e696281f))
 ## [1.83.0](https://github.com/DeveloPassion/store-website/compare/1.82.0...1.83.0) (2026-11-24)
 
 ### Features
