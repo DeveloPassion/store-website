@@ -1,3 +1,4 @@
+## [1.84.1](https://github.com/DeveloPassion/store-website/compare/1.84.0...1.84.1) (2026-12-01)
 ## [1.84.0](https://github.com/DeveloPassion/store-website/compare/1.83.0...1.84.0) (2026-12-01)
 
 ### Features
