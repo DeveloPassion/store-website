@@ -80,7 +80,7 @@
             "name": "Knowledge Master",
             "price": 119.99,
             "priceDisplay": "€119.99/quarter",
-            "description": "Everything in Knowledge Builder, PLUS: Exclusive events (AMAs, group coaching, masterminds). **On the yearly and two-year plans:** **All Courses** ([KM for Beginners](/product/knowledge-management-for-beginners), [Obsidian Course](/product/obsidian-starter-course) + future), **All Tools** ([Knowledge Worker Kit](/product/knowledge-worker-kit), [Obsidian Starter Kit](/product/obsidian-starter-kit), [PKM Library](/product/pkm-library), [AI Ghostwriter Guide](/product/ai-ghostwriter-guide) + future), Implementation Support, Experimental Content. **${computed.includedValue|floor:50|currency:0}+ value included with the yearly and two-year plans!**",
+            "description": "Everything in Knowledge Builder, PLUS: Exclusive events (AMAs, group coaching, masterminds). **On the yearly and two-year plans:** **All Courses** ([KM for Beginners](/product/knowledge-management-for-beginners), [Obsidian Course](/product/obsidian-starter-course) + future), **All Tools** ([Knowledge Worker Kit](/product/knowledge-worker-kit), [Obsidian Starter Kit](/product/obsidian-starter-kit), [AI Ghostwriter Guide](/product/ai-ghostwriter-guide) + future), the free [PKM Library](/product/pkm-library), Implementation Support, Experimental Content. **${computed.includedValue|floor:50|currency:0}+ value included with the yearly and two-year plans!**",
             "gumroadUrl": "https://developassion.gumroad.com/l/knowii?option=NQw4Qu4xyj-5TPRpbbkOAQ%3D%3D",
             "gumroadVariantId": "knowledge-master",
             "paymentFrequency": "quarterly",

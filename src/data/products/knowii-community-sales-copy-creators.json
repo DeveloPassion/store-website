@@ -38,7 +38,7 @@
             "Obsidian Starter Kit (€279.99 value): creator-optimized vault structure included",
             "AI integration strategies: prompts and workflows for AI-assisted creation",
             "Knowledge base of 3,800+ concepts, frameworks, and mental models to fuel your content",
-            "Knowledge Master yearly tools: Knowledge Worker Kit, PKM Library, AI Ghostwriter Guide, AI Master Prompt",
+            "Knowledge Master yearly tools: Knowledge Worker Kit, AI Ghostwriter Guide, AI Master Prompt, plus the free PKM Library",
             "Live creator events: masterclasses on content systems, audience building, and sustainable creation",
             "Monthly creator challenges: Ship 4 pieces in 4 weeks, Build your content pipeline, Launch your first product",
             "Build-in-public channel: share progress, get feedback, stay accountable",
@@ -133,7 +133,7 @@
             "creatorJourney": {
                 "title": "From Scattered Ideas to 20+ Products",
                 "subtitle": "The systems behind prolific creation",
-                "story": "I've been coding since age 8 and writing almost as long. But for years, I struggled with the same problems every creator faces: scattered ideas, inconsistent output, burnout cycles. The turning point came when I stopped trying to create through willpower and started building systems. Today, those systems have produced: 3 books (Learn TypeScript, Dev Concepts series). Hundreds of articles and newsletters across 200+ editions. 20+ digital products including the Obsidian Starter Kit, Knowledge Worker Kit, courses, workshops, masterclasses. The Knowii Community itself. A voice AI app (Knowii Voice). Open-source Obsidian plugins. A PKM Library with 290+ tools and 2,000+ influencers catalogued. Nearly 30,000 notes in my personal vault. All while working half-time as an IT Solution Architect and being a father of 3. The systems work. Now I want to help you build yours.",
+                "story": "I've been coding since age 8 and writing almost as long. But for years, I struggled with the same problems every creator faces: scattered ideas, inconsistent output, burnout cycles. The turning point came when I stopped trying to create through willpower and started building systems. Today, those systems have produced: 3 books (Learn TypeScript, Dev Concepts series). Hundreds of articles and newsletters across 200+ editions. 20+ digital products including the Obsidian Starter Kit, Knowledge Worker Kit, courses, workshops, masterclasses. The Knowii Community itself. A voice AI app (Knowii Voice). Open-source Obsidian plugins. A free PKM Library with 250 tools and 520 people. Nearly 30,000 notes in my personal vault. All while working half-time as an IT Solution Architect and being a father of 3. The systems work. Now I want to help you build yours.",
                 "struggles": [
                     "Years of scattered ideas across too many tools",
                     "Multiple burnout cycles from unsustainable creation",
@@ -148,7 +148,7 @@
                     "Built the Knowii Community from scratch",
                     "Created Knowii Voice AI app",
                     "Developed multiple Obsidian plugins",
-                    "Curated PKM Library with 290+ tools, 350+ articles, 2,000+ influencers",
+                    "Free PKM Library with 250 tools, 320+ articles and 520 people",
                     "Nearly 30,000 notes in personal knowledge vault",
                     "All while working half-time and raising 3 kids"
                 ],

@@ -1,59 +1,59 @@
 {
     "data": [
         {
-            "id": "faq-50",
-            "question": "Is this just a list of links?",
-            "answer": "**No**. It's an organized `Notion` database with context, categorization, and curation. Each resource is **vetted and organized** for discoverability."
+            "id": "faq-pkm-library-free",
+            "question": "Is it really free?",
+            "answer": "Yes. [Open the PKM Library](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+%28PKM+Library%29) and start reading. There's no login, no account, and I don't ask for your e-mail. The library is free, but some of the things it lists aren't, such as books and some of the courses."
         },
         {
-            "id": "faq-51",
-            "question": "How often is it updated?",
-            "answer": "**Regularly**. New resources are added as the PKM ecosystem evolves and new discoveries emerge."
+            "id": "faq-pkm-library-buyers",
+            "question": "I bought the library when it was a paid product. What changes for me?",
+            "answer": "Thank you! Everything you bought is here now: [the PKM Library](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+%28PKM+Library%29). Bookmark that page."
         },
         {
             "id": "faq-52",
             "question": "What format is it in?",
-            "answer": "`Notion` database with **lifetime access**. You can view it directly in `Notion` or duplicate it to your own workspace."
+            "answer": "Normal web pages, on my public notes. You can read them in your browser. The button on this page adds the link to your Gumroad library for €0. You only need that if you like to keep everything there."
+        },
+        {
+            "id": "faq-50",
+            "question": "Is this just a list of links?",
+            "answer": "It's many lists, and they're organized. Articles and videos are grouped by topic and sorted by level. The tools are grouped by use. Each tool, book and person also has its own page."
         },
         {
             "id": "faq-53",
             "question": "Do I need to know anything about PKM to use this?",
-            "answer": "No. Whether you're a **complete beginner** or **advanced practitioner**, the library has resources for your level."
-        },
-        {
-            "id": "faq-54",
-            "question": "Can I suggest resources to add?",
-            "answer": "Yes, through the PKM community. The library benefits from **community contributions**."
-        },
-        {
-            "id": "faq-55",
-            "question": "Is this included in any bundles?",
-            "answer": "Yes - included in: the yearly and two-year **Knowledge Master** plans of the [Knowii Community](/product/knowii-community), [Knowledge Worker Kit](/product/knowledge-worker-kit) (**€349.99**), [Everything Knowledge Bundle](/product/everything-knowledge-bundle) (**€499.99**)."
+            "answer": "No. Begin with the 'Where to start' section. The lists of articles and videos all have a Beginner section too. If you prefer a course, take a look at [Knowledge Management for Beginners](/product/knowledge-management-for-beginners)."
         },
         {
             "id": "faq-56",
             "question": "Will I get overwhelmed by so many resources?",
-            "answer": "No. Resources are **organized by category and topic**. Start with what's relevant to you right now."
+            "answer": "Not if you start simple. Read one article and write one note. Leave the tools for later; they help, but they're just means to an end."
         },
         {
-            "id": "faq-57",
-            "question": "Do you promote your own products in the library?",
-            "answer": "The library includes my own content alongside **2,000+ other resources**. It's about comprehensive coverage, not self-promotion."
+            "id": "faq-51",
+            "question": "How often is it updated?",
+            "answer": "When I can, without a fixed schedule. Some entries are a few years old, and a tool may have changed or disappeared since I added it. I removed the dead links and dead tools that I found when I moved the library to my notes."
         },
         {
-            "id": "faq-58",
-            "question": "Why did you create this?",
-            "answer": "I spent **12+ months** researching the entire PKM ecosystem while building a Knowledge Management startup. When that project didn't get funded, I realized the research itself was invaluable. I turned it into a resource that helps others skip the same journey."
+            "id": "faq-54",
+            "question": "Can I suggest resources to add?",
+            "answer": "Yes, please! Send me an e-mail at sebastien@developassion.be with the link and a sentence about why it's useful. Tell me about mistakes and dead links too."
         },
         {
             "id": "faq-59",
             "question": "What's the people directory?",
-            "answer": "A database of **~2,000 PKM makers**, creators, and experts. Not just tools and articles, **actual people** to follow, learn from, and connect with in the PKM space."
+            "answer": "A list of 520 people, in three groups: makers of tools, authors of books, and writers, teachers and other creators."
         },
         {
-            "id": "faq-60",
-            "question": "How is this different from other PKM resource lists?",
-            "answer": "Most lists are shallow collections that get outdated. This is the result of **12+ months of startup-level research**, covering corners of the PKM ecosystem most people never find, including **niche communities** and experts beyond the usual names."
+            "id": "faq-57",
+            "question": "Do you promote your own products in the library?",
+            "answer": "Some of my articles and products are in the lists, next to everyone else's. I'm biased, of course."
+        },
+        {
+            "id": "faq-58",
+            "question": "Why did you create this?",
+            "answer": "I spent most of 2021 researching PKM for a knowledge management startup. It didn't get funded, but I didn't want the research to go to waste. I sold it as a Notion space first, and now it's free."
         }
     ]
 }

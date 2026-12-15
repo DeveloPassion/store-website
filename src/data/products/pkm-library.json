@@ -1,12 +1,12 @@
 {
     "id": "pkm-library",
-    "name": "PKM Library: 2,000+ Curated PKM Resources",
+    "name": "PKM Library: Nearly 2,000 Free PKM Resources",
     "gumroadId": "Y1L3GmJtDDrStHH5mq8vqg==",
     "isGumroadProduct": true,
     "gumroadProductSlugs": ["PersonalKnowledgeManagementLibrary"],
-    "price": 39.99,
-    "priceDisplay": "€39.99",
-    "priceTier": "budget",
+    "price": 0,
+    "priceDisplay": "FREE",
+    "priceTier": "free",
     "gumroadUrl": "https://developassion.gumroad.com/l/PersonalKnowledgeManagementLibrary",
     "tags": [
         "pkm",
@@ -19,20 +19,15 @@
         "zettelkasten"
     ],
     "contents": [
-        "**290+ Tools**. Complete directory from `Obsidian` to niche apps you've never heard of",
-        "**350+ Articles**. Hand-picked PKM fundamentals, techniques, and expert guides",
-        "**145+ Videos**. Curated tutorials and explanations worth watching",
-        "**90+ Books**. Learning, thinking, writing, journaling, neuroscience, psychology",
-        "**225+ Sites & Blogs**. Where the PKM community actually publishes",
-        "**75+ YouTube Channels**. Creators dedicated to PKM and knowledge work",
-        "**90+ Courses**. Structured learning paths from beginner to advanced",
-        "**90+ Newsletters**. Stay updated without drowning in subscriptions",
-        "**40+ Podcasts**. Audio learning from PKM practitioners and experts",
-        "**70+ Communities**. Forums, Discords, and groups where PKM enthusiasts gather",
-        "**~2,000 PKM Leaders**. The people directory: makers, creators, experts to follow",
-        "**100+ Twitter/X Hashtags**. Topics to track for latest discussions",
-        "**50+ Starter Kits & Templates**. Jump-start your system without starting from scratch",
-        "**80+ Topics**. Resources organized by subject for targeted exploration"
+        "**Open it now**: the [PKM Library](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+%28PKM+Library%29) is on my public notes, free for everyone",
+        "**250 Tools**: apps for note-taking, writing, reading, research and more, grouped by use",
+        "**320+ Articles and 150 Videos**: grouped by topic, from journaling to Zettelkasten",
+        "**80 Books**: note-taking, learning, thinking, writing, psychology and philosophy",
+        "**520 People**: the ones who build the tools, write the books and teach the methods",
+        "**180+ Sites and Blogs**, 75 video channels, 60+ newsletters and 40+ podcasts",
+        "**60+ Communities and Forums**: places where you can talk about all this",
+        "**75+ Courses**, and 40+ starter kits and templates",
+        "**100 Twitter Hashtags** to follow"
     ],
     "featured": false,
     "bestValue": false,
@@ -42,33 +37,14 @@
         "obsidian-starter-kit",
         "knowledge-worker-kit"
     ],
-    "variants": [
-        {
-            "name": "The Library",
-            "price": 39.99,
-            "priceDisplay": "€39.99",
-            "description": "Access to the Personal Knowledge Management Notion space",
-            "gumroadUrl": "https://developassion.gumroad.com/l/PersonalKnowledgeManagementLibrary?option=mG87np3DF6rYFzEEyzSlNQ%3D%3D",
-            "gumroadVariantId": null,
-            "paymentFrequency": null,
-            "prices": null,
-            "includedProducts": []
-        },
-        {
-            "name": "Commercial License",
-            "price": 139.99,
-            "priceDisplay": "€139.99",
-            "description": "Required if you buy the PKM Library for your business",
-            "gumroadUrl": "https://developassion.gumroad.com/l/PersonalKnowledgeManagementLibrary?option=2xsspQa0UQroFmHQwUTNmg%3D%3D",
-            "gumroadVariantId": null,
-            "paymentFrequency": null,
-            "prices": null,
-            "includedProducts": []
-        }
-    ],
+    "variants": null,
     "priority": 60,
-    "mainCategory": "knowledge-bases",
+    "mainCategory": "free",
     "secondaryCategories": [
+        {
+            "id": "knowledge-bases",
+            "distant": false
+        },
         {
             "id": "knowledge-management",
             "distant": false
@@ -82,7 +58,7 @@
     "isSubscription": false,
     "paymentFrequencies": null,
     "defaultPaymentFrequency": null,
-    "landingPageUrl": null,
+    "landingPageUrl": "https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+(PKM+Library)",
     "dsebastienUrl": null,
     "includedProducts": [],
     "targetExperienceLevel": "all-levels",
