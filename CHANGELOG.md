@@ -1,3 +1,10 @@
+## [1.85.1](https://github.com/DeveloPassion/store-website/compare/1.85.0...1.85.1) (2026-12-15)
+
+### Bug Fixes
+
+* **website:** remove the lowest price claim from the voice ai page ([d53b5db](https://github.com/DeveloPassion/store-website/commit/d53b5dbd30e79ff3cc33cb256ffc97a42ea5d1b3))
+* **website:** say what the free pkm library leaves out ([0f39f76](https://github.com/DeveloPassion/store-website/commit/0f39f7696be7ec02fa4f475c3fec8d5437ae5821))
+* **website:** soften the price increase answer of the voice ai faq ([6230703](https://github.com/DeveloPassion/store-website/commit/6230703482460ddc10546bf504d6c8edcef68642))
 ## [1.85.0](https://github.com/DeveloPassion/store-website/compare/1.84.2...1.85.0) (2026-12-15)
 
 ### Features
