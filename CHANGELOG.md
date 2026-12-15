@@ -1,3 +1,8 @@
+## [1.84.2](https://github.com/DeveloPassion/store-website/compare/1.84.1...1.84.2) (2026-12-15)
+
+### Bug Fixes
+
+* **website:** remove false price claims from the bundle FAQ ([75c2fa2](https://github.com/DeveloPassion/store-website/commit/75c2fa27b886a99c8d789d6dfc5c197c4c597dfb))
 ## [1.84.1](https://github.com/DeveloPassion/store-website/compare/1.84.0...1.84.1) (2026-12-01)
 ## [1.84.0](https://github.com/DeveloPassion/store-website/compare/1.83.0...1.84.0) (2026-12-01)
 
