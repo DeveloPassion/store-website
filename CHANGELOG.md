@@ -1,3 +1,8 @@
+## [1.85.0](https://github.com/DeveloPassion/store-website/compare/1.84.2...1.85.0) (2026-12-15)
+
+### Features
+
+* **website:** make the pkm library a free product ([122b791](https://github.com/DeveloPassion/store-website/commit/122b791a653936cdc54bbf6fb5f9c2d343bc7fa3))
 ## [1.84.2](https://github.com/DeveloPassion/store-website/compare/1.84.1...1.84.2) (2026-12-15)
 
 ### Bug Fixes
