@@ -613,16 +613,19 @@ const QuizPage: React.FC = () => {
                                         </div>
                                         <div className='mt-3 flex flex-col gap-2 sm:mt-6 sm:flex-row sm:justify-center sm:gap-3'>
                                             <a
-                                                href={buildGumroadUrl(
-                                                    topRecommendation.product.gumroadUrl,
-                                                    {
-                                                        discountCode:
-                                                            getCurrentPromotionDiscountCode(
-                                                                topRecommendation.product,
-                                                                null
-                                                            )
-                                                    }
-                                                )}
+                                                href={
+                                                    topRecommendation.product.signupUrl ??
+                                                    buildGumroadUrl(
+                                                        topRecommendation.product.gumroadUrl,
+                                                        {
+                                                            discountCode:
+                                                                getCurrentPromotionDiscountCode(
+                                                                    topRecommendation.product,
+                                                                    null
+                                                                )
+                                                        }
+                                                    )
+                                                }
                                                 target='_blank'
                                                 rel='noopener'
                                                 className='bg-secondary hover:bg-secondary/90 inline-flex items-center justify-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold text-white transition-colors sm:gap-2 sm:px-6 sm:py-3 sm:text-base'

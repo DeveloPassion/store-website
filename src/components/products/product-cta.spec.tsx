@@ -98,6 +98,20 @@ describe('ProductCTA Component', () => {
         expect(buyButton).toHaveAttribute('data-gumroad-overlay-checkout', 'true')
     })
 
+    it('should open the signup page instead of Gumroad when the product has one', () => {
+        const product = createMockProduct({
+            price: 0,
+            priceTier: 'free',
+            signupUrl: 'https://www.example.com/free-guide/'
+        })
+
+        const { getByRole } = renderWithRouter(<ProductCTA product={product} />)
+
+        const button = getByRole('link', { name: /get now/i })
+        expect(button).toHaveAttribute('href', 'https://www.example.com/free-guide/')
+        expect(button).not.toHaveAttribute('data-gumroad-overlay-checkout')
+    })
+
     it('should handle Gumroad URL with existing query parameters', () => {
         const product = createMockProduct({
             gumroadUrl: 'https://gumroad.com/test-product?discount=SAVE20'

@@ -807,13 +807,16 @@ const ComparePage: React.FC = () => {
                                                 </span>
                                                 <div className='flex flex-shrink-0 items-center gap-2'>
                                                     <a
-                                                        href={buildGumroadUrl(product.gumroadUrl, {
-                                                            discountCode:
-                                                                getCurrentPromotionDiscountCode(
-                                                                    product,
-                                                                    null
-                                                                )
-                                                        })}
+                                                        href={
+                                                            product.signupUrl ??
+                                                            buildGumroadUrl(product.gumroadUrl, {
+                                                                discountCode:
+                                                                    getCurrentPromotionDiscountCode(
+                                                                        product,
+                                                                        null
+                                                                    )
+                                                            })
+                                                        }
                                                         target='_blank'
                                                         rel='noopener'
                                                         className='bg-secondary hover:bg-secondary/90 inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-white transition-colors'
@@ -1277,16 +1280,19 @@ const ComparePage: React.FC = () => {
                                                 <td key={product.id} className='p-4 text-center'>
                                                     <div className='flex flex-col gap-2'>
                                                         <a
-                                                            href={buildGumroadUrl(
-                                                                product.gumroadUrl,
-                                                                {
-                                                                    discountCode:
-                                                                        getCurrentPromotionDiscountCode(
-                                                                            product,
-                                                                            null
-                                                                        )
-                                                                }
-                                                            )}
+                                                            href={
+                                                                product.signupUrl ??
+                                                                buildGumroadUrl(
+                                                                    product.gumroadUrl,
+                                                                    {
+                                                                        discountCode:
+                                                                            getCurrentPromotionDiscountCode(
+                                                                                product,
+                                                                                null
+                                                                            )
+                                                                    }
+                                                                )
+                                                            }
                                                             target='_blank'
                                                             rel='noopener'
                                                             className='bg-secondary hover:bg-secondary/90 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold text-white transition-colors'
