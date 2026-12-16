@@ -1,3 +1,8 @@
+## [1.86.2](https://github.com/DeveloPassion/store-website/compare/1.86.1...1.86.2) (2026-12-16)
+
+### Bug Fixes
+
+* **website:** remove the total value claims from the everything knowledge bundle ([307e33e](https://github.com/DeveloPassion/store-website/commit/307e33e6a4c9429f79de2c2e585c358519ea05c7))
 ## [1.86.1](https://github.com/DeveloPassion/store-website/compare/1.86.0...1.86.1) (2026-12-16)
 
 ### Bug Fixes
