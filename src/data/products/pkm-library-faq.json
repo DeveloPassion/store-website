@@ -16,6 +16,11 @@
             "answer": "Normal web pages, on my public notes. You can read them in your browser. The button on this page adds the link to your Gumroad library for €0. You only need that if you like to keep everything there."
         },
         {
+            "id": "faq-pkm-library-vault",
+            "question": "Can I get it as an Obsidian vault?",
+            "answer": "Yes. [Get the PKM Library vault](https://www.dsebastien.net/free-pkm-tools-database/), a small Obsidian vault with the library as notes, and tables to sort and filter them. It's free too, but I do ask for your e-mail address there. If you only want to look something up, the online library is enough."
+        },
+        {
             "id": "faq-50",
             "question": "Is this just a list of links?",
             "answer": "It's many lists, and they're organized. Articles and videos are grouped by topic and sorted by level. The tools are grouped by use. Each tool, book and person also has its own page."
