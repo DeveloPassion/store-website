@@ -79,6 +79,11 @@
             "id": "faq-8",
             "question": "What's the difference between Essentials and Premium?",
             "answer": "**Essentials** (**${product.variants.0.price|currency}**) includes the complete vault, the online user guide and every future update. **Premium** (**${product.variants.1.price|currency}**) adds the **Obsidian Starter Course**, a video course of over two hours on `Obsidian` and PKM fundamentals. Both are one-time purchases with free updates for life."
+        },
+        {
+            "id": "faq-gift",
+            "question": "Can I give it as a gift?",
+            "answer": "Yes.\n\n1. Keep only this product in your cart. The gift option only shows when there's a single product in it.\n2. At checkout, turn on \"Give as a gift?\".\n3. Type the recipient's email and, if you want, a message. They'll see your email address, unless you turn on \"Stay anonymous to the recipient\".\n4. Pay. Gumroad emails them the gift right away, with the download link and your message. You can't schedule it for a later date, so pay on the day you want it to arrive."
         }
     ]
 }

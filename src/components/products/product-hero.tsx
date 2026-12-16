@@ -445,6 +445,13 @@ const ProductHero: React.FC<ProductHeroProps> = ({
                             </Button>
                         </div>
 
+                        {/* Seasonal gift line */}
+                        {product.giftNote && (
+                            <p className='text-primary/70 mt-3 px-3 text-sm sm:px-0'>
+                                {product.giftNote}
+                            </p>
+                        )}
+
                         {/* Trust Badges */}
                         {product.salesCopy?.guarantees &&
                             product.salesCopy.guarantees.length > 0 && (

@@ -107,6 +107,7 @@ const BaseProductSchema = z.object({
     priceTier: PriceTierSchema,
     gumroadUrl: z.string().url('Gumroad URL must be a valid URL'),
     variants: z.array(ProductVariantSchema).nullable(),
+    giftNote: z.string().min(1).optional(), // Seasonal line under the buy button of the product page; remove it when the season ends
 
     // Subscription - isSubscription is strictly required, others nullable
     isSubscription: z.boolean(),
