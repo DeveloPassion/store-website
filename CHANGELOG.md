@@ -1,3 +1,13 @@
+## [1.86.0](https://github.com/DeveloPassion/store-website/compare/1.85.1...1.86.0) (2026-12-16)
+
+### Features
+
+* **website:** add the christmas gift banner, gift lines and gift faq ([e08209a](https://github.com/DeveloPassion/store-website/commit/e08209a6a6c0c0427d6436bf4fa36459ff20449d))
+* **website:** open the signup page for the free search cheat sheet ([c78a426](https://github.com/DeveloPassion/store-website/commit/c78a426410bb013c105dee80acd5a9ee09a8ec5e))
+
+### Reverts
+
+* open the signup page for the free search cheat sheet ([6f223a0](https://github.com/DeveloPassion/store-website/commit/6f223a0004dc216d45f3353cc43da520a1b4166e))
 ## [1.85.1](https://github.com/DeveloPassion/store-website/compare/1.85.0...1.85.1) (2026-12-15)
 
 ### Bug Fixes
