@@ -1,3 +1,8 @@
+## [1.87.0](https://github.com/DeveloPassion/store-website/compare/1.86.2...1.87.0) (2026-12-16)
+
+### Features
+
+* **website:** link the pkm library to its obsidian vault ([d9923af](https://github.com/DeveloPassion/store-website/commit/d9923afd56ec02dc7ab633bb22a26958de497664))
 ## [1.86.2](https://github.com/DeveloPassion/store-website/compare/1.86.1...1.86.2) (2026-12-16)
 
 ### Bug Fixes
