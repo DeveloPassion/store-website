@@ -1,3 +1,8 @@
+## [1.87.1](https://github.com/DeveloPassion/store-website/compare/1.87.0...1.87.1) (2026-12-16)
+
+### Bug Fixes
+
+* **website:** correct the numbers of the pkm library ([db3b9e6](https://github.com/DeveloPassion/store-website/commit/db3b9e6fdd1a5bb85367ebe268c2bd7adf88052e))
 ## [1.87.0](https://github.com/DeveloPassion/store-website/compare/1.86.2...1.87.0) (2026-12-16)
 
 ### Features
