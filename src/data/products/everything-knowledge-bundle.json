@@ -8,6 +8,7 @@
     "priceDisplay": "€499.99",
     "priceTier": "premium",
     "gumroadUrl": "https://developassion.gumroad.com/l/everything-knowledge",
+    "hideTotalValue": true,
     "giftNote": "Giving the Everything Knowledge Bundle as a gift? At checkout, turn on \"Give as a gift?\" and type their email. Gumroad sends them the whole bundle, with your message, as soon as you pay.",
     "tags": ["bundle", "pkm", "knowledge-management", "knowledge-work", "lifetime-access"],
     "contents": [

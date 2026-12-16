@@ -107,6 +107,7 @@ const BaseProductSchema = z.object({
     priceTier: PriceTierSchema,
     gumroadUrl: z.string().url('Gumroad URL must be a valid URL'),
     variants: z.array(ProductVariantSchema).nullable(),
+    hideTotalValue: z.boolean().optional(), // Hides the summed value of the included products (the sum counts nested products twice)
     giftNote: z.string().min(1).optional(), // Seasonal line under the buy button of the product page; remove it when the season ends
 
     // Subscription - isSubscription is strictly required, others nullable

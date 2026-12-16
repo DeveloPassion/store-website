@@ -415,7 +415,8 @@ const ProductFeatures: React.FC<ProductFeaturesProps> = ({
                                             {totalProductsCount === 1 ? 'Product' : 'Products'}{' '}
                                             Included
                                             {hasVariantSpecific && ` with your ${variantLabel}`}
-                                            {totalBonusValue > 0 &&
+                                            {!product.hideTotalValue &&
+                                                totalBonusValue > 0 &&
                                                 ` (Total Value: €${totalBonusValue.toFixed(0)}+)`}
                                         </div>
                                         <div className='text-primary/60 text-sm'>

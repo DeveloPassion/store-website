@@ -3,13 +3,7 @@
         "userCount": "30+",
         "timeSaved": null,
         "ratings": null,
-        "additionalStats": [
-            {
-                "value": "$589+",
-                "label": "Value of knowledge delivered",
-                "link": null
-            }
-        ],
+        "additionalStats": [],
         "lastSale": "2026-12-01T10:00:29Z"
     }
 }
