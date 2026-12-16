@@ -1,3 +1,8 @@
+## [1.86.1](https://github.com/DeveloPassion/store-website/compare/1.86.0...1.86.1) (2026-12-16)
+
+### Bug Fixes
+
+* **website:** remove the save claim from the everything knowledge bundle ([00c2615](https://github.com/DeveloPassion/store-website/commit/00c261559a1c22ec2c7cef5a71e2b6430ef33597))
 ## [1.86.0](https://github.com/DeveloPassion/store-website/compare/1.85.1...1.86.0) (2026-12-16)
 
 ### Features
