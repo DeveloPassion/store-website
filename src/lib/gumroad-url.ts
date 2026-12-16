@@ -105,18 +105,13 @@ export const buildGumroadUrlFromProduct = (
 
 /**
  * Buy link for a product: same as buildGumroadUrlFromProduct, plus the discount code of the
- * current promotion when the promotion window is active and the promotion covers the product/variant.
- * A product with a signup page gets the address of that page instead.
+ * current promotion when the promotion window is active and the promotion covers the product/variant
  */
 export const buildGumroadBuyUrl = (
     product: Product,
     selectedVariant?: ProductVariant,
     selectedFrequency?: PaymentFrequency
 ): string => {
-    if (product.signupUrl) {
-        return product.signupUrl
-    }
-
     const variant = selectedVariant || product.variants?.[0] || null
     return buildGumroadUrlFromProduct(
         product,
@@ -125,9 +120,3 @@ export const buildGumroadBuyUrl = (
         getCurrentPromotionDiscountCode(product, variant)
     )
 }
-
-/**
- * Value of `data-gumroad-overlay-checkout` on a buy link: set only when the link opens Gumroad
- */
-export const getGumroadOverlayAttribute = (product: Product): 'true' | undefined =>
-    product.signupUrl ? undefined : 'true'

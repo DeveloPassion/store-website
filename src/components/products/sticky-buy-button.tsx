@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { FaShoppingCart } from 'react-icons/fa'
 import type { Product, ProductVariant } from '@/schemas/product.schema'
 import type { PaymentFrequency } from '@/schemas/product.schema'
-import { buildGumroadBuyUrl, getGumroadOverlayAttribute } from '@/lib/gumroad-url'
+import { buildGumroadBuyUrl } from '@/lib/gumroad-url'
 import { formatFrequencyPrice, getVariantPriceForFrequency } from '@/lib/variant-pricing'
 import { Button } from '@/components/ui/button'
 import { MarkdownContent } from '@/components/ui/markdown-content'
@@ -149,7 +149,7 @@ const StickyBuyButton: React.FC<StickyBuyButtonProps> = ({
                             <Button
                                 as='a'
                                 href={gumroadUrl}
-                                data-gumroad-overlay-checkout={getGumroadOverlayAttribute(product)}
+                                data-gumroad-overlay-checkout='true'
                                 size='md'
                                 leftIcon={<FaShoppingCart className='h-4 w-4' aria-hidden='true' />}
                                 className='whitespace-nowrap hover:!scale-100'

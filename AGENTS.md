@@ -153,7 +153,7 @@ Schema: `src/schemas/placeholder.schema.ts`
 
 **CLI**: `bun run update:products` | **Validate**: `bun run validate:products`
 
-**Individual fields**: id, name, gumroadId, isGumroadProduct, gumroadProductSlugs, activeSalesCopyId, price, priceDisplay, priceTier, currency, discount, isSubscription, paymentFrequencies, defaultPaymentFrequency, mainCategory, secondaryCategories, tags, variants, gumroadUrl, signupUrl, websiteUrl, demoUrl, documentationUrl, githubUrl, status, featured, bestValue, bestseller, priority, includedProducts, createdAt, updatedAt
+**Individual fields**: id, name, gumroadId, isGumroadProduct, gumroadProductSlugs, activeSalesCopyId, price, priceDisplay, priceTier, currency, discount, isSubscription, paymentFrequencies, defaultPaymentFrequency, mainCategory, secondaryCategories, tags, variants, gumroadUrl, websiteUrl, demoUrl, documentationUrl, githubUrl, status, featured, bestValue, bestseller, priority, includedProducts, createdAt, updatedAt
 
 ### Gumroad Integration Fields
 

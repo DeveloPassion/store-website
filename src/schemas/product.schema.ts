@@ -106,7 +106,6 @@ const BaseProductSchema = z.object({
     priceDisplay: z.string().min(1, 'Price display is required'),
     priceTier: PriceTierSchema,
     gumroadUrl: z.string().url('Gumroad URL must be a valid URL'),
-    signupUrl: z.string().url('Signup URL must be a valid URL').optional(), // Page with the email form that delivers a free product; every button opens it instead of Gumroad
     variants: z.array(ProductVariantSchema).nullable(),
 
     // Subscription - isSubscription is strictly required, others nullable
