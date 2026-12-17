@@ -4,7 +4,7 @@ import { FaShoppingCart, FaHeart, FaRegHeart, FaStar, FaTrophy, FaFire } from 'r
 import type { Product } from '@/schemas/product.schema'
 import categoriesData from '@/data/categories.json'
 import type { Category } from '@/schemas/category.schema'
-import { buildGumroadBuyUrl } from '@/lib/gumroad-url'
+import { buildGumroadBuyUrl, getBuyLinkProps } from '@/lib/gumroad-url'
 import { isInWishlist, toggleWishlist, getWishlist } from '@/lib/wishlist'
 import { Button } from '@/components/ui/button'
 import { MarkdownContent } from '@/components/ui/markdown-content'
@@ -290,7 +290,7 @@ const ProductCardEcommerce: React.FC<ProductCardEcommerceProps> = ({
                         <Button
                             as='a'
                             href={buildGumroadBuyUrl(product)}
-                            data-gumroad-overlay-checkout='true'
+                            {...getBuyLinkProps(product)}
                             size='sm'
                             leftIcon={<FaShoppingCart className='h-4 w-4' />}
                             onClick={handleBuyClick}

@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 import { formatDistanceToNow } from 'date-fns'
 import type { Product, ProductVariant } from '@/schemas/product.schema'
 import type { PaymentFrequency } from '@/schemas/product.schema'
-import { buildGumroadBuyUrl } from '@/lib/gumroad-url'
+import { buildGumroadBuyUrl, getBuyLinkProps } from '@/lib/gumroad-url'
 import {
     formatFrequencyPrice,
     getVariantFrequencies,
@@ -436,7 +436,7 @@ const ProductHero: React.FC<ProductHeroProps> = ({
                                     selectedVariant,
                                     selectedFrequency
                                 )}
-                                data-gumroad-overlay-checkout='true'
+                                {...getBuyLinkProps(product)}
                                 size='lg'
                                 className='flex-1 sm:flex-none'
                                 onClick={handleBuyClick}

@@ -105,6 +105,24 @@ describe('StickyBuyButton', () => {
         })
     })
 
+    it('should not use the Gumroad overlay for a product not sold on Gumroad', async () => {
+        window.scrollY = 600
+        const product = {
+            ...mockProduct,
+            isGumroadProduct: false,
+            gumroadUrl: 'https://www.dsebastien.net/free-page/'
+        }
+        const { getByRole } = render(<StickyBuyButton product={product} />)
+
+        await waitFor(() => {
+            const buyButton = getByRole('link')
+            expect(buyButton).toHaveAttribute('href', 'https://www.dsebastien.net/free-page/')
+            expect(buyButton).not.toHaveAttribute('data-gumroad-overlay-checkout')
+            expect(buyButton).toHaveAttribute('target', '_blank')
+            expect(buyButton).toHaveAttribute('rel', 'noopener')
+        })
+    })
+
     it('should show product tagline', async () => {
         window.scrollY = 600
         const { getByText } = render(<StickyBuyButton product={mockProduct} />)

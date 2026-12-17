@@ -135,3 +135,14 @@ export const buildGumroadBuyUrl = (
         getCurrentPromotionDiscountCode(product, variant)
     )
 }
+
+/**
+ * Extra attributes of a buy link. A Gumroad product opens the Gumroad overlay checkout;
+ * a product that is not sold on Gumroad links to its own page, in a new tab.
+ */
+export const getBuyLinkProps = (
+    product: Pick<Product, 'isGumroadProduct'>
+): { 'data-gumroad-overlay-checkout': 'true' } | { target: '_blank'; rel: 'noopener' } =>
+    product.isGumroadProduct === false
+        ? { target: '_blank', rel: 'noopener' }
+        : { 'data-gumroad-overlay-checkout': 'true' }

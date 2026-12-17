@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { FaShieldAlt, FaCheckCircle, FaLock, FaCreditCard, FaUndo, FaStar } from 'react-icons/fa'
 import Section from '@/components/ui/section'
 import type { Product } from '@/schemas/product.schema'
-import { buildGumroadBuyUrl } from '@/lib/gumroad-url'
+import { buildGumroadBuyUrl, getBuyLinkProps } from '@/lib/gumroad-url'
 import { resolveStatItem } from '@/lib/stats-helpers'
 import { Button } from '@/components/ui/button'
 import { MarkdownContent } from '@/components/ui/markdown-content'
@@ -32,30 +32,36 @@ const ProductCTA: React.FC<ProductCTAProps> = ({ product }) => {
                     <h2 className='mb-4 text-3xl font-bold sm:text-4xl md:text-5xl'>
                         Ready to Get Started?
                     </h2>
-                    <p className='text-primary/70 mx-auto mb-8 max-w-2xl text-lg sm:text-xl'>
-                        Join thousands of satisfied users and transform the way you work today.
-                    </p>
+                    {product.isGumroadProduct !== false && (
+                        <p className='text-primary/70 mx-auto mb-8 max-w-2xl text-lg sm:text-xl'>
+                            Join thousands of satisfied users and transform the way you work today.
+                        </p>
+                    )}
 
                     {/* Price */}
                     <div className='mb-8'>
-                        <div className='text-primary/60 mb-2 text-sm tracking-wide uppercase'>
-                            {product.isSubscription ? 'Subscription' : 'One-Time Payment'}
-                        </div>
+                        {product.isGumroadProduct !== false && (
+                            <div className='text-primary/60 mb-2 text-sm tracking-wide uppercase'>
+                                {product.isSubscription ? 'Subscription' : 'One-Time Payment'}
+                            </div>
+                        )}
                         <div className='text-secondary mb-2 text-4xl font-bold sm:text-5xl'>
                             {product.priceDisplay}
                         </div>
-                        <div className='text-primary/60 text-sm'>
-                            {product.isSubscription
-                                ? 'Cancel anytime. Flexible plans available.'
-                                : 'Lifetime access. No subscriptions.'}
-                        </div>
+                        {product.isGumroadProduct !== false && (
+                            <div className='text-primary/60 text-sm'>
+                                {product.isSubscription
+                                    ? 'Cancel anytime. Flexible plans available.'
+                                    : 'Lifetime access. No subscriptions.'}
+                            </div>
+                        )}
                     </div>
 
                     {/* CTA Button */}
                     <Button
                         as='a'
                         href={buildGumroadBuyUrl(product)}
-                        data-gumroad-overlay-checkout='true'
+                        {...getBuyLinkProps(product)}
                         size='lg'
                         className='mb-4 shadow-xl hover:shadow-2xl sm:px-12 sm:text-xl'
                     >

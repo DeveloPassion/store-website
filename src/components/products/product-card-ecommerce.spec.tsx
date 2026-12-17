@@ -166,6 +166,20 @@ describe('ProductCardEcommerce Component', () => {
         expect(buyButton).toHaveAttribute('data-gumroad-overlay-checkout', 'true')
     })
 
+    it('should not use the Gumroad overlay for a product not sold on Gumroad', () => {
+        const product = createMockProduct({
+            isGumroadProduct: false,
+            gumroadUrl: 'https://www.dsebastien.net/free-page/'
+        })
+        const { getByText } = renderWithRouter(<ProductCardEcommerce product={product} />)
+
+        const buyButton = getByText('Buy').closest('a')
+        expect(buyButton).toHaveAttribute('href', 'https://www.dsebastien.net/free-page/')
+        expect(buyButton).not.toHaveAttribute('data-gumroad-overlay-checkout')
+        expect(buyButton).toHaveAttribute('target', '_blank')
+        expect(buyButton).toHaveAttribute('rel', 'noopener')
+    })
+
     it('should have call-to-action overlay on hover', () => {
         const product = createMockProduct()
         const { getByText } = renderWithRouter(<ProductCardEcommerce product={product} />)

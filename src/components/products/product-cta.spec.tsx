@@ -85,6 +85,24 @@ describe('ProductCTA Component', () => {
         expect(getByText('Lifetime access. No subscriptions.')).toBeInTheDocument()
     })
 
+    it('should not show the paid-product texts for a product not sold on Gumroad', () => {
+        const product = createMockProduct({
+            isGumroadProduct: false,
+            gumroadUrl: 'https://www.dsebastien.net/free-page/'
+        })
+        const { queryByText, getByRole } = renderWithRouter(<ProductCTA product={product} />)
+
+        expect(queryByText(/Join thousands of satisfied users/)).not.toBeInTheDocument()
+        expect(queryByText('One-Time Payment')).not.toBeInTheDocument()
+        expect(queryByText('Lifetime access. No subscriptions.')).not.toBeInTheDocument()
+
+        const buyButton = getByRole('link', { name: /buy now|get now/i })
+        expect(buyButton).toHaveAttribute('href', 'https://www.dsebastien.net/free-page/')
+        expect(buyButton).not.toHaveAttribute('data-gumroad-overlay-checkout')
+        expect(buyButton).toHaveAttribute('target', '_blank')
+        expect(buyButton).toHaveAttribute('rel', 'noopener')
+    })
+
     it('should have correct Gumroad URL with wanted=true and quantity=1 parameters', () => {
         const product = createMockProduct({ gumroadUrl: 'https://gumroad.com/test-product' })
 
