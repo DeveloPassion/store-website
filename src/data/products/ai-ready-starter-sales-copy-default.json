@@ -3,12 +3,19 @@
     "salesCopy": {
         "tagline": "An AI-driven second brain in your Obsidian vault: your AI follows the rules of your vault, and builds wikis from your sources.",
         "secondaryTagline": null,
-        "problem": "Your AI interviews you, designs your note types with you, and writes the rules of your vault in one file, `VAULT.md`.",
-        "problemPoints": ["Your AI follows the rules of your vault"],
-        "agitate": "It builds the folders, templates and Bases views, and reads those rules before it writes anything.",
-        "agitatePoints": ["Your AI reads the rules before it writes anything"],
-        "solution": "Then it builds LLM wikis on the topics you choose, from the sources you give it, and helps you turn the best articles into your own notes.",
-        "solutionPoints": ["Wikis built from the sources you give it"],
+        "problem": "Point an AI at a folder of loose notes and it has to guess. What kind of note is this? Which fields matter? Where does a new one go? Is that project finished, or still running?",
+        "problemPoints": [
+            "Nobody ever wrote the rules down, so your AI has nothing else to go on."
+        ],
+        "agitate": "Sometimes it guesses right. Often it doesn't, and you clean up after it: a client note in the wrong folder, a status nobody uses, a property spelled three different ways.",
+        "agitatePoints": [
+            "It answers from whatever it remembers, and you can't check where any of it comes from."
+        ],
+        "solution": "Your AI interviews you, designs your note types with you, and writes the rules of your vault in one file, `VAULT.md`.",
+        "solutionPoints": [
+            "It builds the folders, templates and Bases views, and reads those rules before it writes anything.",
+            "Then it builds LLM wikis on the topics you choose, from the sources you give it, and helps you turn the best articles into your own notes."
+        ],
         "description": "Your AI interviews you, designs your note types with you, and writes the rules of your vault in one file, `VAULT.md`. It builds the folders, templates and Bases views, and reads those rules before it writes anything. Then it builds LLM wikis on the topics you choose, from the sources you give it, and helps you turn the best articles into your own notes. Free and open source, for a new vault or the one you already have.",
         "highlights": ["**Free and open source**: under the MIT license"],
         "benefits": {
@@ -21,8 +28,8 @@
         "notForYou": [],
         "trustBadges": [],
         "guarantees": [],
-        "metaTitle": "",
-        "metaDescription": "",
+        "metaTitle": "Free AI Ready Starter: an AI-driven second brain in your Obsidian vault",
+        "metaDescription": "An AI-driven second brain in your Obsidian vault: your AI follows the rules of your vault, and builds wikis from your sources.",
         "keywords": [],
         "storytelling": null,
         "timeline": null,
