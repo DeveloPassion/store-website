@@ -808,6 +808,8 @@ const ComparePage: React.FC = () => {
                                                 <div className='flex flex-shrink-0 items-center gap-2'>
                                                     <a
                                                         href={buildGumroadUrl(product.gumroadUrl, {
+                                                            isGumroadProduct:
+                                                                product.isGumroadProduct,
                                                             discountCode:
                                                                 getCurrentPromotionDiscountCode(
                                                                     product,
@@ -1280,6 +1282,8 @@ const ComparePage: React.FC = () => {
                                                             href={buildGumroadUrl(
                                                                 product.gumroadUrl,
                                                                 {
+                                                                    isGumroadProduct:
+                                                                        product.isGumroadProduct,
                                                                     discountCode:
                                                                         getCurrentPromotionDiscountCode(
                                                                             product,

@@ -616,6 +616,9 @@ const QuizPage: React.FC = () => {
                                                 href={buildGumroadUrl(
                                                     topRecommendation.product.gumroadUrl,
                                                     {
+                                                        isGumroadProduct:
+                                                            topRecommendation.product
+                                                                .isGumroadProduct,
                                                         discountCode:
                                                             getCurrentPromotionDiscountCode(
                                                                 topRecommendation.product,

@@ -219,7 +219,7 @@ describe('buildGumroadUrlFromProduct', () => {
         id: 'test-product',
         name: 'Test Product',
         gumroadId: null,
-        isGumroadProduct: false,
+        isGumroadProduct: true,
         gumroadProductSlugs: null,
         price: 99,
         priceDisplay: '€99',
@@ -502,6 +502,44 @@ describe('buildGumroadUrlFromProduct', () => {
         it('should not add offer_code without a discount code', () => {
             const result = buildGumroadUrlFromProduct(baseProduct)
             expect(result).not.toContain('offer_code=')
+        })
+    })
+
+    describe('Products that are not sold on Gumroad', () => {
+        const landingPage = 'https://www.dsebastien.net/free-ai-ready-starter/'
+        const freeProduct: Product = {
+            ...baseProduct,
+            isGumroadProduct: false,
+            gumroadUrl: landingPage,
+            price: 0
+        }
+
+        afterEach(() => {
+            setSystemTime()
+        })
+
+        it('should not add any parameter in buildGumroadUrl', () => {
+            expect(buildGumroadUrl(landingPage, { isGumroadProduct: false })).toBe(landingPage)
+        })
+
+        it('should keep existing query parameters and fragment untouched', () => {
+            const url = 'https://www.dsebastien.net/page/?a=1#form'
+            expect(buildGumroadUrl(url, { isGumroadProduct: false })).toBe(url)
+        })
+
+        it('should not add parameters in buildGumroadUrlFromProduct', () => {
+            expect(buildGumroadUrlFromProduct(freeProduct)).toBe(landingPage)
+        })
+
+        it('should not add parameters in buildGumroadBuyUrl', () => {
+            setSystemTime(new Date('2000-01-01T00:00:00Z'))
+            expect(buildGumroadBuyUrl(freeProduct)).toBe(landingPage)
+        })
+
+        it('should still add the parameters for a Gumroad product', () => {
+            expect(buildGumroadUrlFromProduct(baseProduct)).toBe(
+                'https://gumroad.com/l/test-product?wanted=true&quantity=1'
+            )
         })
     })
 

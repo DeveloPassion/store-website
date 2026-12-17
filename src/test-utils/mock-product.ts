@@ -14,7 +14,7 @@ export const createMockProduct = (overrides: Partial<Product> = {}): Product => 
 
     // Gumroad integration
     gumroadId: null,
-    isGumroadProduct: false,
+    isGumroadProduct: true,
     gumroadProductSlugs: null,
 
     // Pricing

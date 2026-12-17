@@ -7,6 +7,8 @@ export interface GumroadUrlOptions {
     paymentFrequency?: PaymentFrequency | null
     discountCode?: string
     wanted?: boolean
+    /** Set to false for a product that is not sold on Gumroad: the URL is returned unchanged */
+    isGumroadProduct?: boolean
 }
 
 /**
@@ -23,7 +25,19 @@ export const buildGumroadUrl = (
         return '#'
     }
 
-    const { variantId, quantity = 1, paymentFrequency, discountCode, wanted = true } = options
+    const {
+        variantId,
+        quantity = 1,
+        paymentFrequency,
+        discountCode,
+        wanted = true,
+        isGumroadProduct = true
+    } = options
+
+    // Not a Gumroad product: the Gumroad parameters mean nothing there
+    if (!isGumroadProduct) {
+        return url
+    }
 
     // Split URL into base and fragment
     const [baseUrl = '', fragment] = url.split('#')
@@ -99,7 +113,8 @@ export const buildGumroadUrlFromProduct = (
             product.defaultPaymentFrequency ||
             undefined,
         quantity: 1,
-        wanted: true
+        wanted: true,
+        isGumroadProduct: product.isGumroadProduct
     })
 }
 
