@@ -1,3 +1,14 @@
+## [1.88.0](https://github.com/DeveloPassion/store-website/compare/1.87.2...1.88.0) (2026-12-17)
+
+### Features
+
+* **website:** add the AI Ready Starter as a free product ([c80bce3](https://github.com/DeveloPassion/store-website/commit/c80bce37798ed59963f7f55d395f4cec1d9de5c6))
+
+### Bug Fixes
+
+* **website:** fill the AI Ready Starter meta tags and problem copy ([24f227f](https://github.com/DeveloPassion/store-website/commit/24f227f9df7970ba9807b24eea7414d4ee440e86))
+* **website:** leave out the Gumroad overlay and paid-product texts for products not sold on Gumroad ([1a7df58](https://github.com/DeveloPassion/store-website/commit/1a7df58ff3ff46f88050904244fc7cb35810af0d))
+* **website:** skip the Gumroad parameters for products not sold on Gumroad ([9449a23](https://github.com/DeveloPassion/store-website/commit/9449a23dbcab48922a59f0bc8a64842cba642d13))
 ## [1.87.2](https://github.com/DeveloPassion/store-website/compare/1.87.1...1.87.2) (2026-12-16)
 
 ### Bug Fixes
