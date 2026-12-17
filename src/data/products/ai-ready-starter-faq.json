@@ -1,0 +1,39 @@
+{
+    "data": [
+        {
+            "id": "faq-ai-ready-starter-free",
+            "question": "Is it really free?",
+            "answer": "Yes. It's free and open source, under the MIT license. Nothing in it is switched off or held back for a paid version. Get the sentence to paste and the download link by email (with a few short follow-up emails), or download it from [GitHub](https://github.com/dsebastien/ai-ready-starter)."
+        },
+        {
+            "id": "faq-ai-ready-starter-llm-wiki",
+            "question": "What is an LLM wiki?",
+            "answer": "A knowledge base on one topic that your AI writes and maintains from the sources you choose. It keeps a copy of each source, records where each claim comes from, and flags contradictions. Every article shows how far to trust it: a confidence level, a maturity computed from its content, and a `reviewed` mark that only you can set. The wiki skills also work in a vault without the setup."
+        },
+        {
+            "id": "faq-ai-ready-starter-ai-tools",
+            "question": "Which AI tools does it work with?",
+            "answer": "Any AI tool that can read and write files in your vault folder: `Claude Code`, `Codex`, `OpenCode`, `Cursor` and similar. A chat window alone isn't enough, because the setup creates files in your vault. If your tool can also download files and run commands, one sentence is enough to start: your AI downloads the starter and begins the setup."
+        },
+        {
+            "id": "faq-ai-ready-starter-existing-vault",
+            "question": "Does it work on my existing vault?",
+            "answer": "Yes. Your AI reads a sample of your notes first and reuses the properties you already have. During setup, it never deletes, moves or renames a note; it only adds. Then `vault-check` shows you which notes break the new rules, and fixes them only after your yes."
+        },
+        {
+            "id": "faq-ai-ready-starter-osk",
+            "question": "What's the difference with the Obsidian Starter Kit?",
+            "answer": "The wiki skills of the starter are a light version of the ones that are part of the [Obsidian Starter Kit](/product/obsidian-starter-kit), which has much more: my own Obsidian vault, ready to use, a knowledge system for your whole life with a full AI assistant system."
+        },
+        {
+            "id": "faq-ai-ready-starter-ai-kit",
+            "question": "And AI Kit for Obsidian?",
+            "answer": "The starter writes your rules in a Markdown file that your AI reads. AI Kit for Obsidian will add a plugin that holds those rules and enforces them; it's coming, and people who get the starter by email hear about it first."
+        },
+        {
+            "id": "faq-ai-ready-starter-plugins",
+            "question": "Do I need community plugins?",
+            "answer": "No. It only uses features that ship with Obsidian: Properties, the Templates core plugin and Bases. The wikis need no plugin either."
+        }
+    ]
+}

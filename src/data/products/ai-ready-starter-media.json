@@ -1,0 +1,19 @@
+{
+    "data": [
+        {
+            "id": "cover-ai-ready-starter",
+            "type": "image",
+            "url": "/assets/images/products/ai-ready-starter/ai-ready-starter-cover.webp",
+            "title": "AI Ready Starter",
+            "altText": "Cover of the AI Ready Starter",
+            "order": 0,
+            "group": "cover",
+            "width": 800,
+            "height": 450,
+            "description": null,
+            "caption": null,
+            "youtubeId": null,
+            "thumbnailUrl": null
+        }
+    ]
+}

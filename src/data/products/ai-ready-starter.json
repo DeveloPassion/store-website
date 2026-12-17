@@ -1,0 +1,50 @@
+{
+    "id": "ai-ready-starter",
+    "name": "AI Ready Starter",
+    "gumroadId": null,
+    "isGumroadProduct": false,
+    "gumroadProductSlugs": null,
+    "price": 0,
+    "priceDisplay": "FREE",
+    "priceTier": "free",
+    "gumroadUrl": "https://www.dsebastien.net/free-ai-ready-starter/",
+    "tags": [
+        "free-guide",
+        "lead-magnet",
+        "obsidian",
+        "ai",
+        "ai-assistants",
+        "llms",
+        "second-brain"
+    ],
+    "contents": [
+        "**Setup guide** (`SETUP.md`): a goal-first interview, your note types designed with you, a plan you approve before anything is built",
+        "**Vault contract template** (`VAULT.md`) and **agent instructions** (`AGENTS.md`), so every AI tool reads your rules first",
+        "**Vault skills**: interview me, new note, check my vault, change my structure",
+        "**Wiki skills**: create a wiki, ingest a source, ask the wiki, grow the wiki, check the wiki, graduate an article",
+        "**One folder, template and Bases view per note type**, plus a Home note, built during setup",
+        "**User guide** (`USER-GUIDE.md`): everyday use, wikis, troubleshooting, and a worked example from the first source to your own notes",
+        "**Example contracts**: a one-person design studio, a teacher, a researcher, a student, a writer, a consultant and a small club"
+    ],
+    "featured": false,
+    "bestValue": false,
+    "bestseller": false,
+    "crossSellIds": ["obsidian-starter-kit"],
+    "variants": null,
+    "priority": 45,
+    "mainCategory": "free",
+    "secondaryCategories": [
+        { "id": "obsidian", "distant": false },
+        { "id": "ai-tools", "distant": false },
+        { "id": "knowledge-bases", "distant": true }
+    ],
+    "activeSalesCopyId": "default",
+    "isSubscription": false,
+    "paymentFrequencies": null,
+    "defaultPaymentFrequency": null,
+    "landingPageUrl": "https://www.dsebastien.net/free-ai-ready-starter/",
+    "dsebastienUrl": null,
+    "includedProducts": [],
+    "targetExperienceLevel": "all-levels",
+    "deliveryStyle": "hands-on"
+}

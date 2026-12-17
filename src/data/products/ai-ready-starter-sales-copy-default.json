@@ -1,0 +1,33 @@
+{
+    "id": "default",
+    "salesCopy": {
+        "tagline": "An AI-driven second brain in your Obsidian vault: your AI follows the rules of your vault, and builds wikis from your sources.",
+        "secondaryTagline": null,
+        "problem": "Your AI interviews you, designs your note types with you, and writes the rules of your vault in one file, `VAULT.md`.",
+        "problemPoints": ["Your AI follows the rules of your vault"],
+        "agitate": "It builds the folders, templates and Bases views, and reads those rules before it writes anything.",
+        "agitatePoints": ["Your AI reads the rules before it writes anything"],
+        "solution": "Then it builds LLM wikis on the topics you choose, from the sources you give it, and helps you turn the best articles into your own notes.",
+        "solutionPoints": ["Wikis built from the sources you give it"],
+        "description": "Your AI interviews you, designs your note types with you, and writes the rules of your vault in one file, `VAULT.md`. It builds the folders, templates and Bases views, and reads those rules before it writes anything. Then it builds LLM wikis on the topics you choose, from the sources you give it, and helps you turn the best articles into your own notes. Free and open source, for a new vault or the one you already have.",
+        "highlights": ["**Free and open source**: under the MIT license"],
+        "benefits": {
+            "immediate": [],
+            "systematic": [],
+            "longTerm": []
+        },
+        "targetAudience": [],
+        "perfectFor": [],
+        "notForYou": [],
+        "trustBadges": [],
+        "guarantees": [],
+        "metaTitle": "",
+        "metaDescription": "",
+        "keywords": [],
+        "storytelling": null,
+        "timeline": null,
+        "courseContent": null,
+        "howItWorks": null,
+        "mediaSections": null
+    }
+}
