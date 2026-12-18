@@ -164,6 +164,7 @@ describe('ProductCardEcommerce Component', () => {
             'https://gumroad.com/l/my-product?wanted=true&quantity=1'
         )
         expect(buyButton).toHaveAttribute('data-gumroad-overlay-checkout', 'true')
+        expect(buyButton).toHaveAttribute('rel', 'nofollow')
     })
 
     it('should not use the Gumroad overlay for a product not sold on Gumroad', () => {

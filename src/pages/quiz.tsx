@@ -627,7 +627,12 @@ const QuizPage: React.FC = () => {
                                                     }
                                                 )}
                                                 target='_blank'
-                                                rel='noopener'
+                                                rel={
+                                                    topRecommendation.product.isGumroadProduct ===
+                                                    false
+                                                        ? 'noopener'
+                                                        : 'nofollow noopener'
+                                                }
                                                 className='bg-secondary hover:bg-secondary/90 inline-flex items-center justify-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold text-white transition-colors sm:gap-2 sm:px-6 sm:py-3 sm:text-base'
                                             >
                                                 <FaShoppingCart className='h-3 w-3 sm:h-4 sm:w-4' />

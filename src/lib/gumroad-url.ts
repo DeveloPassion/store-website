@@ -137,12 +137,15 @@ export const buildGumroadBuyUrl = (
 }
 
 /**
- * Extra attributes of a buy link. A Gumroad product opens the Gumroad overlay checkout;
+ * Extra attributes of a buy link. A Gumroad product opens the Gumroad overlay checkout
+ * (nofollow: crawlers must not follow checkout links);
  * a product that is not sold on Gumroad links to its own page, in a new tab.
  */
 export const getBuyLinkProps = (
     product: Pick<Product, 'isGumroadProduct'>
-): { 'data-gumroad-overlay-checkout': 'true' } | { target: '_blank'; rel: 'noopener' } =>
+):
+    | { 'data-gumroad-overlay-checkout': 'true'; 'rel': 'nofollow' }
+    | { target: '_blank'; rel: 'noopener' } =>
     product.isGumroadProduct === false
         ? { target: '_blank', rel: 'noopener' }
-        : { 'data-gumroad-overlay-checkout': 'true' }
+        : { 'data-gumroad-overlay-checkout': 'true', 'rel': 'nofollow' }

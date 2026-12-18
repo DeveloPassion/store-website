@@ -817,7 +817,11 @@ const ComparePage: React.FC = () => {
                                                                 )
                                                         })}
                                                         target='_blank'
-                                                        rel='noopener'
+                                                        rel={
+                                                            product.isGumroadProduct === false
+                                                                ? 'noopener'
+                                                                : 'nofollow noopener'
+                                                        }
                                                         className='bg-secondary hover:bg-secondary/90 inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-white transition-colors'
                                                     >
                                                         <FaShoppingCart className='h-3 w-3' />
@@ -1292,7 +1296,11 @@ const ComparePage: React.FC = () => {
                                                                 }
                                                             )}
                                                             target='_blank'
-                                                            rel='noopener'
+                                                            rel={
+                                                                product.isGumroadProduct === false
+                                                                    ? 'noopener'
+                                                                    : 'nofollow noopener'
+                                                            }
                                                             className='bg-secondary hover:bg-secondary/90 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold text-white transition-colors'
                                                         >
                                                             <FaShoppingCart className='h-3 w-3' />

@@ -1,5 +1,10 @@
 import { describe, it, expect, afterEach, setSystemTime } from 'bun:test'
-import { buildGumroadUrl, buildGumroadBuyUrl, buildGumroadUrlFromProduct } from './gumroad-url'
+import {
+    buildGumroadUrl,
+    buildGumroadBuyUrl,
+    buildGumroadUrlFromProduct,
+    getBuyLinkProps
+} from './gumroad-url'
 import type { Product } from '@/schemas/product.schema'
 
 describe('buildGumroadUrl', () => {
@@ -553,6 +558,23 @@ describe('buildGumroadUrlFromProduct', () => {
             const result = buildGumroadBuyUrl(baseProduct)
             expect(result).toContain('wanted=true')
             expect(result).not.toContain('offer_code=')
+        })
+    })
+})
+
+describe('buy link attributes', () => {
+    it('adds nofollow to the Gumroad overlay link', () => {
+        expect(getBuyLinkProps({ isGumroadProduct: true })).toEqual({
+            'data-gumroad-overlay-checkout': 'true',
+            'rel': 'nofollow'
+        })
+        expect(getBuyLinkProps({ isGumroadProduct: true })).toHaveProperty('rel', 'nofollow')
+    })
+
+    it('keeps noopener and a new tab for a product not sold on Gumroad', () => {
+        expect(getBuyLinkProps({ isGumroadProduct: false })).toEqual({
+            target: '_blank',
+            rel: 'noopener'
         })
     })
 })

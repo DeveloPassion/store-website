@@ -1,5 +1,6 @@
 import type { Product } from '@/schemas/product.schema'
 import type { SortOption } from '@/types/products-filter'
+import { pinFirst } from '@/lib/pinned-products'
 
 /**
  * Fisher-Yates shuffle algorithm for randomizing arrays
@@ -100,7 +101,13 @@ export function sortProductsIntelligently(products: Product[]): Product[] {
     const sortedTier5 = sortByMainCategory(tier5)
 
     // Combine all tiers in order
-    return [...sortedTier1, ...sortedTier2, ...sortedTier3, ...sortedTier4, ...sortedTier5]
+    return pinFirst([
+        ...sortedTier1,
+        ...sortedTier2,
+        ...sortedTier3,
+        ...sortedTier4,
+        ...sortedTier5
+    ])
 }
 
 /**
@@ -147,7 +154,13 @@ export function sortBestValueProducts(products: Product[]): Product[] {
     const sortedTier5 = sortByMainCategory(tier5)
 
     // Combine all tiers in order
-    return [...sortedTier1, ...sortedTier2, ...sortedTier3, ...sortedTier4, ...sortedTier5]
+    return pinFirst([
+        ...sortedTier1,
+        ...sortedTier2,
+        ...sortedTier3,
+        ...sortedTier4,
+        ...sortedTier5
+    ])
 }
 
 /**
@@ -186,7 +199,7 @@ export function sortFeaturedProducts(products: Product[]): Product[] {
     const sortedTier4 = shuffle(tier4)
 
     // Combine all tiers in order
-    return [...sortedTier1, ...sortedTier2, ...sortedTier3, ...sortedTier4]
+    return pinFirst([...sortedTier1, ...sortedTier2, ...sortedTier3, ...sortedTier4])
 }
 
 /**
