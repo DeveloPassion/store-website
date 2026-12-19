@@ -16,5 +16,14 @@ export const redirectPagesDev = (url: URL): Response | null => {
 }
 
 export const onRequest = (context: MiddlewareContext): Promise<Response> | Response => {
-    return redirectPagesDev(new URL(context.request.url)) ?? context.next()
+    // Fail open: any error in the host check must never break the store
+    try {
+        const redirect = redirectPagesDev(new URL(context.request.url))
+        if (redirect) {
+            return redirect
+        }
+    } catch {
+        // fall through to the static assets
+    }
+    return context.next()
 }

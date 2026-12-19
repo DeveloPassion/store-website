@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'bun:test'
-import { redirectPagesDev } from './_middleware'
+import { onRequest, redirectPagesDev } from './_middleware'
 
 describe('redirectPagesDev', () => {
     it('redirects the production pages.dev host with path and query', () => {
@@ -21,5 +21,22 @@ describe('redirectPagesDev', () => {
 
     it('does not match a look-alike host', () => {
         expect(redirectPagesDev(new URL('https://evilpages.dev.example.com/'))).toBeNull()
+    })
+
+    it('passes custom domain requests to next() untouched', async () => {
+        const next = async () => new Response('asset')
+        const res = await onRequest({
+            request: new Request('https://www.store.dsebastien.net/x'),
+            next
+        })
+        expect(res.status).toBe(200)
+        expect(await res.text()).toBe('asset')
+    })
+
+    it('fails open when the request URL cannot be parsed', async () => {
+        const next = async () => new Response('asset')
+        const request = { url: 'not a url' } as unknown as Request
+        const res = await onRequest({ request, next })
+        expect(await res.text()).toBe('asset')
     })
 })
