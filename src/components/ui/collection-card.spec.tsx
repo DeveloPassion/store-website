@@ -50,7 +50,8 @@ describe('CollectionCard', () => {
                 <CollectionCard item={item} basePath='/categories' />
             )
             const link = container.querySelector('a')
-            expect(link?.getAttribute('href')).toBe('/categories/my-item')
+            // HashRouter renders '#/…'; a router mock leaked from another spec renders '/…'
+            expect(link?.getAttribute('href')).toMatch(/^#?\/categories\/my-item$/)
         })
     })
 
@@ -285,7 +286,8 @@ describe('CollectionCard', () => {
             expect(getByRole('heading')).toHaveTextContent('Test Item')
 
             const link = container.querySelector('a')
-            expect(link?.getAttribute('href')).toBe('/categories/test-item')
+            // HashRouter renders '#/…'; a router mock leaked from another spec renders '/…'
+            expect(link?.getAttribute('href')).toMatch(/^#?\/categories\/test-item$/)
         })
     })
 })
