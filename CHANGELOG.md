@@ -1,3 +1,13 @@
+## [1.89.0](https://github.com/DeveloPassion/store-website/compare/1.88.0...1.89.0) (2026-12-19)
+
+### Features
+
+* **website:** feature the everything knowledge bundle ([2eb2a46](https://github.com/DeveloPassion/store-website/commit/2eb2a46f72a21facf8d2f85f7a04796a7bd3b1ea))
+* **website:** pin the bundle first and the Starter Kit second in the default order ([cbf7b07](https://github.com/DeveloPassion/store-website/commit/cbf7b07703e20a1c6863b46e8e04612b7ff5b5c5))
+
+### Bug Fixes
+
+* **website:** make the collection card spec independent of router mocks ([744f741](https://github.com/DeveloPassion/store-website/commit/744f741479943804370a5a2fe0c6cfa68a56a469))
 ## [1.88.0](https://github.com/DeveloPassion/store-website/compare/1.87.2...1.88.0) (2026-12-17)
 
 ### Features
