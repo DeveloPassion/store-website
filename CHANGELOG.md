@@ -1,3 +1,12 @@
+## [1.90.0](https://github.com/DeveloPassion/store-website/compare/1.89.0...1.90.0) (2026-12-19)
+
+### Features
+
+* **website:** redirect pages.dev hosts to the store domain ([4706642](https://github.com/DeveloPassion/store-website/commit/4706642b3fd7f632557d4bf8ff97df38096c6d27))
+
+### Bug Fixes
+
+* **website:** fail open in the pages.dev redirect middleware ([3d7953d](https://github.com/DeveloPassion/store-website/commit/3d7953dcf0a036939cfdbde8ff19983021f879a7))
 ## [1.89.0](https://github.com/DeveloPassion/store-website/compare/1.88.0...1.89.0) (2026-12-19)
 
 ### Features
