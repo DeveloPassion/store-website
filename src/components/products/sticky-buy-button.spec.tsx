@@ -102,6 +102,7 @@ describe('StickyBuyButton', () => {
             const buyButton = getByRole('link')
             expect(buyButton).toHaveAttribute('href', expect.stringContaining('gumroad.com/test'))
             expect(buyButton).toHaveAttribute('data-gumroad-overlay-checkout', 'true')
+            expect(buyButton).toHaveAttribute('rel', 'nofollow')
         })
     })
 

@@ -24,7 +24,7 @@
         "Free Bonuses: [Beginner's Guide to Obsidian](/product/beginners-guide-obsidian), [Knowledge System Checklist](/product/knowledge-system-checklist), [Obsidian Search Cheat Sheet](/product/obsidian-search-cheat-sheet)",
         "**All Future Additions**: New products automatically added at no extra cost"
     ],
-    "featured": false,
+    "featured": true,
     "bestValue": true,
     "bestseller": true,
     "crossSellIds": ["knowledge-worker-kit", "obsidian-starter-kit"],
