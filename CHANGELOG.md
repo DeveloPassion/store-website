@@ -1,3 +1,8 @@
+## [1.91.0](https://github.com/DeveloPassion/store-website/compare/1.90.1...1.91.0) (2026-12-21)
+
+### Features
+
+* **website:** publish testimonials.json at the build ([a41bdc2](https://github.com/DeveloPassion/store-website/commit/a41bdc242046089fceb12bb19dc49084d29f18db))
 ## [1.90.1](https://github.com/DeveloPassion/store-website/compare/1.90.0...1.90.1) (2026-12-21)
 
 ### Bug Fixes
