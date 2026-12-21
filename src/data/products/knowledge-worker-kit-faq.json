@@ -3,7 +3,12 @@
         {
             "id": "faq-32",
             "question": "What exactly do I get?",
-            "answer": "**Private community access**, **dozens of in-depth articles** covering clarity, PKM, journaling, personal organization, career management, and habits. Plus all the bonuses (**€450+** worth including [Obsidian Starter Kit](/product/obsidian-starter-kit), courses, workshops), and **lifetime access** to everything I add in the future."
+            "answer": "**Private community access**, **dozens of in-depth articles** covering clarity, PKM, journaling, personal organization, career management, and habits. Plus all the bonuses (**€450+** worth: the [Obsidian Starter Kit](/product/obsidian-starter-kit), the [Obsidian Starter Course](/product/obsidian-starter-course) and five workshops), and **lifetime access** to everything I add in the future."
+        },
+        {
+            "id": "faq-45",
+            "question": "Where do I find the bonuses after I buy?",
+            "answer": "The Obsidian Starter Kit and the Obsidian Starter Course are NOT in your Gumroad library. They're inside the [Knowii Community](/product/knowii-community), in their own spaces. I send you the invitation myself, within 24 to 48 hours of your purchase. The five workshop recordings are on the Knowledge Worker Kit page in your Gumroad library, available right after you buy. The [PKM Library](/product/pkm-library) is free and public. For the order to follow, see [the Knowledge Worker Kit learning path](https://learn.knowii.net/paths/knowledge-worker-kit)."
         },
         {
             "id": "faq-33",
@@ -13,12 +18,12 @@
         {
             "id": "faq-42",
             "question": "Is all the content complete?",
-            "answer": "The core foundations are deep and ready: **Clarity, **PKM & Journaling**, and **Personal Organization**. Other sections like learning, projects, planning, and task management are actively being expanded. Lifetime access means you get everything: now and in the future."
+            "answer": "The core foundations are deep and ready: **Clarity**, **PKM & Journaling**, and **Personal Organization**. Other sections like learning, projects, planning, and task management are actively being expanded. Lifetime access means you get everything: now and in the future."
         },
         {
             "id": "faq-34",
             "question": "How is this different from your other products?",
-            "answer": "This is **everything in one place**. The [Obsidian Starter Kit](/product/obsidian-starter-kit) focuses on Obsidian specifically. [Knowledge Management for Beginners](/product/knowledge-management-for-beginners) teaches PKM theory. The Knowledge Worker Kit covers all of it plus **clarity on your values, principles, and goals**. The foundation most products skip."
+            "answer": "The Knowledge Worker Kit is a guide plus a community. The guide starts with **clarity on your values, principles, and goals** (the foundation most products skip), then covers **13 topic areas**: PKM, journaling, personal organization, career management, habits and more. The [Obsidian Starter Kit](/product/obsidian-starter-kit) and the [Obsidian Starter Course](/product/obsidian-starter-course) come with it as bonuses. [Knowledge Management for Beginners](/product/knowledge-management-for-beginners) is a separate course that teaches PKM from the ground up. It is NOT included in the kit."
         },
         {
             "id": "faq-35",
@@ -61,9 +66,9 @@
             "answer": "It won't. This is a living system that I continuously update based on my own practice. Lifetime access means you always get the latest version."
         },
         {
-            "id": "faq-42",
+            "id": "faq-43",
             "question": "What is the difference between the Knowledge Worker Kit and the Everything Knowledge Bundle?",
-            "answer": "The Knowledge Worker Kit already includes a lot of bonuses (€450+ worth). The [Everything Knowledge Bundle](/product/everything-knowledge-bundle) adds a few extras on top: [Knowii Voice AI](/product/knowii-voice-ai) and the [Knowledge Management for Beginners](/product/knowledge-management-for-beginners) course. Both include lifetime access and future updates. If you prefer a one-time purchase with the maximum coverage, the Everything Knowledge Bundle is the better option. You can [compare both side-by-side](/compare?products=knowledge-worker-kit,everything-knowledge-bundle) to see exactly what each includes."
+            "answer": "The Knowledge Worker Kit already includes a lot of bonuses (€450+ worth). The [Everything Knowledge Bundle](/product/everything-knowledge-bundle) adds four products on top: the [Knowledge Management for Beginners](/product/knowledge-management-for-beginners) course, the [AI Ghostwriter Guide](/product/ai-ghostwriter-guide), [Knowii Voice AI](/product/knowii-voice-ai) and [The Obsidian Search Handbook](/product/obsidian-search-handbook). Both include lifetime access and future updates. If you prefer a one-time purchase with the maximum coverage, the Everything Knowledge Bundle is the better option. You can [compare both side-by-side](/compare?products=knowledge-worker-kit,everything-knowledge-bundle) to see exactly what each includes."
         }
     ]
 }
