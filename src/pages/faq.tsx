@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useEffect } from 'react'
 import { FaQuestionCircle, FaExternalLinkAlt } from 'react-icons/fa'
 import Section from '@/components/ui/section'
@@ -138,7 +139,7 @@ const FAQPage: React.FC = () => {
             title: 'Frequently Asked Questions - Knowledge Forge',
             description:
                 'Learn about our store, why we use Gumroad for secure payments, and how the shopping experience works.',
-            url: 'https://store.dsebastien.net/faq'
+            url: `${STORE_ORIGIN}/faq`
         })
     }, [])
 

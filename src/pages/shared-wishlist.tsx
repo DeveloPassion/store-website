@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect, useRef } from 'react'
 import { useSearchParams, useNavigate, Link } from 'react-router'
 import { FaHeart, FaGift } from 'react-icons/fa'
@@ -59,7 +60,7 @@ const SharedWishlistPage: React.FC = () => {
         updateAllMetaTags({
             title: 'Shared Wishlist - Knowledge Forge',
             description: 'Check out this curated selection of products shared with you!',
-            url: `https://store.dsebastien.net/shared-wishlist${productIdsParam ? `?products=${productIdsParam}` : ''}`
+            url: `${STORE_ORIGIN}/shared-wishlist${productIdsParam ? `?products=${productIdsParam}` : ''}`
         })
     }, [productIdsParam])
 

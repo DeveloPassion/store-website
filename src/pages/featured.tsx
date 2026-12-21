@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { Link } from 'react-router'
 import { FaStar, FaCheckCircle, FaRocket } from 'react-icons/fa'
@@ -27,7 +28,7 @@ const FeaturedPage: React.FC = () => {
             title: 'Featured Products - Knowledge Forge',
             description:
                 'Discover our handpicked featured products. The best tools, courses, and resources for knowledge workers.',
-            url: 'https://store.dsebastien.net/featured'
+            url: `${STORE_ORIGIN}/featured`
         })
     }, [])
 

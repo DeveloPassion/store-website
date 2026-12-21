@@ -1,7 +1,9 @@
 // Cloudflare Pages Functions middleware: send every *.pages.dev host (production
 // and branch previews) to the same path on the real store domain with a 301.
 // Requests on the custom domains pass straight through to the static assets.
-const CANONICAL_ORIGIN = 'https://store.dsebastien.net'
+import { STORE_ORIGIN } from '../src/lib/store-origin'
+
+const CANONICAL_ORIGIN = STORE_ORIGIN
 
 interface MiddlewareContext {
     request: Request

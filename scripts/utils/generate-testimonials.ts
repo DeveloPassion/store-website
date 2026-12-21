@@ -7,6 +7,7 @@
  * Output: dist/testimonials.json
  */
 
+import { STORE_ORIGIN } from '../../src/lib/store-origin.js'
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
@@ -18,7 +19,7 @@ const SRC = join(__dirname, '../../src/data/products.json')
 const OUT_DIR = join(__dirname, '../../dist')
 const OUT = join(OUT_DIR, 'testimonials.json')
 
-const STORE_URL = 'https://store.dsebastien.net'
+const STORE_URL = STORE_ORIGIN
 
 if (!existsSync(SRC)) {
     console.error(

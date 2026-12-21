@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { Link, useRouteError, isRouteErrorResponse } from 'react-router'
 import { FaBug, FaHome } from 'react-icons/fa'
@@ -35,7 +36,7 @@ const ErrorPage: React.FC = () => {
             title: 'Error - Knowledge Forge',
             description:
                 'Something went wrong. Browse our featured products while we fix the issue.',
-            url: 'https://store.dsebastien.net/error'
+            url: `${STORE_ORIGIN}/error`
         })
     }, [])
 

@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { useSearchParams } from 'react-router'
 import { FaSearch, FaStar, FaFolder } from 'react-icons/fa'
@@ -31,7 +32,7 @@ const CategoriesPage: React.FC = () => {
             title: 'Categories - Knowledge Forge',
             description:
                 'Browse products by category. Find courses, kits, templates, and tools organized by topic.',
-            url: 'https://store.dsebastien.net/categories'
+            url: `${STORE_ORIGIN}/categories`
         })
     }, [])
 

@@ -1,7 +1,7 @@
 # Global security headers for all responses
 /*
   # CORS - only allow requests from own domain
-  Access-Control-Allow-Origin: https://store.dsebastien.net
+  Access-Control-Allow-Origin: https://www.store.dsebastien.net
 
   # HSTS - enforce HTTPS for 2 years, include subdomains, preload-ready
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -43,7 +43,7 @@
 
 # Public products catalog — consumed by ai-wiki sites and notes.dsebastien.net for CTA generation.
 # The global /* rule already attaches a same-origin ACAO header; Cloudflare COMBINES headers from
-# all matching rules, which would produce the invalid "https://store.dsebastien.net, *" double
+# all matching rules, which would produce the invalid "https://www.store.dsebastien.net, *" double
 # value that browsers reject. Detach the inherited header first, then set the single value.
 /products-light.json
   ! Access-Control-Allow-Origin

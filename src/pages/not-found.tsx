@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { Link } from 'react-router'
 import { FaExclamationTriangle, FaHome } from 'react-icons/fa'
@@ -23,7 +24,7 @@ const NotFoundPage: React.FC = () => {
             title: '404 - Page Not Found - Knowledge Forge',
             description:
                 "The page you're looking for doesn't exist. Browse our featured products instead.",
-            url: 'https://store.dsebastien.net/404'
+            url: `${STORE_ORIGIN}/404`
         })
     }, [])
 

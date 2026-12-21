@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { Link } from 'react-router'
 import { FaTrophy, FaCheckCircle } from 'react-icons/fa'
@@ -27,7 +28,7 @@ const MostValuePage: React.FC = () => {
             title: 'Best Value Products - Knowledge Forge',
             description:
                 'Get the most bang for your buck. Our carefully curated selection of products that deliver exceptional value for knowledge workers.',
-            url: 'https://store.dsebastien.net/best-value'
+            url: `${STORE_ORIGIN}/best-value`
         })
     }, [])
 

@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useEffect } from 'react'
 import { Link } from 'react-router'
 import {
@@ -24,7 +25,7 @@ const HelpPage: React.FC = () => {
             title: 'Help - Knowledge Forge',
             description:
                 'Get assistance with your purchases and products. Contact support for issues, refunds, or product questions.',
-            url: 'https://store.dsebastien.net/help'
+            url: `${STORE_ORIGIN}/help`
         })
     }, [])
 

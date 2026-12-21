@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { Link, useSearchParams, useParams } from 'react-router'
 import {
@@ -188,27 +189,27 @@ const HomeEcommerce: React.FC = () => {
             updateAllMetaTags({
                 title: `${decodedTagName} Products - Knowledge Forge`,
                 description: `Browse all products tagged with ${decodedTagName}`,
-                url: `https://store.dsebastien.net/tags/${encodeURIComponent(decodedTagName)}`
+                url: `${STORE_ORIGIN}/tags/${encodeURIComponent(decodedTagName)}`
             })
         } else if (categoryFilter) {
             const categoryName = categoryFilter.charAt(0).toUpperCase() + categoryFilter.slice(1)
             updateAllMetaTags({
                 title: `${categoryName} - Knowledge Forge`,
                 description: `Browse ${categoryName} products`,
-                url: `https://store.dsebastien.net/?category=${encodeURIComponent(categoryFilter)}`
+                url: `${STORE_ORIGIN}/?category=${encodeURIComponent(categoryFilter)}`
             })
         } else if (searchQuery) {
             updateAllMetaTags({
                 title: `Search: ${searchQuery} - Knowledge Forge`,
                 description: `Search results for ${searchQuery}`,
-                url: `https://store.dsebastien.net/?q=${encodeURIComponent(searchQuery)}`
+                url: `${STORE_ORIGIN}/?q=${encodeURIComponent(searchQuery)}`
             })
         } else {
             // Default home page meta tags
             updateAllMetaTags({
                 title: 'Knowledge Forge - Sébastien Dubois',
                 description: randomTagline.text,
-                url: 'https://store.dsebastien.net'
+                url: STORE_ORIGIN
             })
         }
     }, [decodedTagName, categoryFilter, searchQuery, randomTagline])

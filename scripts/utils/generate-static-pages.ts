@@ -5,6 +5,7 @@
  * enabling direct URL access on static hosting like GitHub Pages.
  */
 
+import { STORE_ORIGIN } from '../../src/lib/store-origin.js'
 import { readFileSync, writeFileSync, mkdirSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
@@ -13,7 +14,7 @@ import type { Category } from '../../src/schemas/category.schema.js'
 import type { GlobalFAQFile } from '../../src/schemas/global-faq.schema.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
-const BASE_URL = 'https://store.dsebastien.net'
+const BASE_URL = STORE_ORIGIN
 
 // Load products data
 const productsJsonPath = join(__dirname, '../../src/data/products.json')

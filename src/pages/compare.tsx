@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useState, useMemo, useEffect, useCallback, useRef } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -153,8 +154,8 @@ const ComparePage: React.FC = () => {
 
         const url =
             selectedIds.length > 0
-                ? `https://store.dsebastien.net/compare?products=${selectedIds.join(',')}`
-                : 'https://store.dsebastien.net/compare'
+                ? `${STORE_ORIGIN}/compare?products=${selectedIds.join(',')}`
+                : `${STORE_ORIGIN}/compare`
 
         updateAllMetaTags({ title, description, url })
     }, [selectedIds, products])

@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useState, useEffect, useMemo } from 'react'
 import { useSearchParams } from 'react-router'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -271,13 +272,13 @@ const AllTestimonialsPage: React.FC = () => {
             updateAllMetaTags({
                 title: `${filteredProduct.name} Testimonials - Knowledge Forge`,
                 description: `Read ${singleProductTestimonials.length} testimonials for ${filteredProduct.name}. See what customers are saying about their experience.`,
-                url: `https://store.dsebastien.net/testimonials?product=${filteredProduct.id}`
+                url: `${STORE_ORIGIN}/testimonials?product=${filteredProduct.id}`
             })
         } else {
             updateAllMetaTags({
                 title: 'All Testimonials - Knowledge Forge',
                 description: `Read ${totalTestimonials} authentic testimonials from satisfied customers across all our products. See what people are saying about their experience.`,
-                url: 'https://store.dsebastien.net/testimonials'
+                url: `${STORE_ORIGIN}/testimonials`
             })
         }
     }, [
