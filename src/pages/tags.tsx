@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { useSearchParams } from 'react-router'
 import { FaTag, FaSearch, FaStar } from 'react-icons/fa'
@@ -28,7 +29,7 @@ const TagsPage: React.FC = () => {
             title: 'Tags - Knowledge Forge',
             description:
                 'Browse products by tag. Discover courses, kits, templates, and tools by specific topics and features.',
-            url: 'https://store.dsebastien.net/tags'
+            url: `${STORE_ORIGIN}/tags`
         })
     }, [])
 

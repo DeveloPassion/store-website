@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect, useRef } from 'react'
 import { Link, useParams, useNavigate } from 'react-router'
 import { FaStar } from 'react-icons/fa'
@@ -79,7 +80,7 @@ const CategoryPage: React.FC = () => {
             updateAllMetaTags({
                 title: `${category.name} - Knowledge Forge`,
                 description: `${category.description} - Explore all products in the ${category.name} category.`,
-                url: `https://store.dsebastien.net/categories/${categoryId}`
+                url: `${STORE_ORIGIN}/categories/${categoryId}`
             })
         }
     }, [category, categoryId])

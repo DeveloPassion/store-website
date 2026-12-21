@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useState, useEffect, useRef } from 'react'
 import { FaFilter } from 'react-icons/fa'
 import Section from '@/components/ui/section'
@@ -119,8 +120,8 @@ const ProductsPage: React.FC = () => {
         // Build URL with current params
         const params = new URLSearchParams(window.location.search)
         const urlWithParams = params.toString()
-            ? `https://store.dsebastien.net/products?${params.toString()}`
-            : 'https://store.dsebastien.net/products'
+            ? `${STORE_ORIGIN}/products?${params.toString()}`
+            : `${STORE_ORIGIN}/products`
 
         updateAllMetaTags({
             title: 'Products - Knowledge Forge',

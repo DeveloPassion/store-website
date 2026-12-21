@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect } from 'react'
 import { Link } from 'react-router'
 import { FaStar, FaCheckCircle, FaFire } from 'react-icons/fa'
@@ -27,7 +28,7 @@ const BestSellersPage: React.FC = () => {
             title: 'Best Sellers - Knowledge Forge',
             description:
                 'Discover our most popular products. Bestsellers trusted by thousands of knowledge workers worldwide.',
-            url: 'https://store.dsebastien.net/best-sellers'
+            url: `${STORE_ORIGIN}/best-sellers`
         })
     }, [])
 

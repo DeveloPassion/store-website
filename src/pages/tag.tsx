@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect, useRef } from 'react'
 import { Link, useParams, useNavigate } from 'react-router'
 import { FaStar } from 'react-icons/fa'
@@ -111,7 +112,7 @@ const TagPage: React.FC = () => {
             updateAllMetaTags({
                 title: `${tagData.name} Products - Knowledge Forge`,
                 description: `Explore all ${tagData.count} products tagged with ${tagData.name}. Find courses, templates, kits, and tools for ${tagData.name}.`,
-                url: `https://store.dsebastien.net/tags/${tagId}`
+                url: `${STORE_ORIGIN}/tags/${tagId}`
             })
         }
     }, [tagData, tagId])

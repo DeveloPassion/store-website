@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useEffect, useRef } from 'react'
 import { useParams, useNavigate } from 'react-router'
 import { Breadcrumb } from '@/components/ui/breadcrumb'
@@ -97,7 +98,7 @@ const ProductPageContent: React.FC<ProductPageContentProps> = ({ productSlug }) 
                 product.salesCopy?.metaDescription ||
                 product.salesCopy?.description ||
                 `${product.name} - Available at Knowledge Forge`
-            const url = `https://store.dsebastien.net/product/${product.id}/`
+            const url = `${STORE_ORIGIN}/product/${product.id}/`
 
             // Find cover image - use the primary one (lowest order = highest priority)
             const coverImage = product.media
@@ -108,7 +109,7 @@ const ProductPageContent: React.FC<ProductPageContentProps> = ({ productSlug }) 
             const image = coverImage
                 ? coverImage.url.startsWith('http')
                     ? coverImage.url
-                    : `https://store.dsebastien.net${coverImage.url}`
+                    : `${STORE_ORIGIN}${coverImage.url}`
                 : undefined
 
             // Update all meta tags (title, description, OG, Twitter, canonical)

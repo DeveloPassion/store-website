@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect, useState, useRef } from 'react'
 import { Link } from 'react-router'
 import { FaHeart, FaShare } from 'react-icons/fa'
@@ -87,7 +88,7 @@ const WishlistPage: React.FC = () => {
             title: 'My Wishlist - Knowledge Forge',
             description:
                 'View and manage your saved products. Your personal wishlist of tools, courses, and resources.',
-            url: 'https://store.dsebastien.net/wishlist'
+            url: `${STORE_ORIGIN}/wishlist`
         })
     }, [])
 

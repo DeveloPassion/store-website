@@ -4,6 +4,7 @@
  * This file helps LLMs understand the site structure and content.
  */
 
+import { STORE_ORIGIN } from '../../src/lib/store-origin.js'
 import { readFileSync, writeFileSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
@@ -54,7 +55,7 @@ const content = `# Knowledge Forge
 Author: Sébastien Dubois
 Website: https://dsebastien.net
 Newsletter: https://dsebastien.net/newsletter
-Store: https://store.dsebastien.net
+Store: ${STORE_ORIGIN}
 
 ## Content Structure
 - / - Homepage with products
@@ -107,7 +108,7 @@ ${categoryProducts
     .map(
         (product) => `- **${product.name}**: ${product.salesCopy.tagline}
   Price: ${product.priceDisplay}
-  URL: https://store.dsebastien.net/product/${product.id}`
+  URL: ${STORE_ORIGIN}/product/${product.id}`
     )
     .join('\n')}`
     })

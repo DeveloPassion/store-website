@@ -4,6 +4,7 @@
  * Includes the homepage, all product detail pages, and all tag pages.
  */
 
+import { STORE_ORIGIN } from '../../src/lib/store-origin.js'
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
@@ -11,7 +12,7 @@ import type { AggregatedProduct } from '../../src/schemas/product.schema.js'
 import type { Category } from '../../src/schemas/category.schema.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
-const BASE_URL = 'https://store.dsebastien.net'
+const BASE_URL = STORE_ORIGIN
 
 interface SitemapUrl {
     loc: string

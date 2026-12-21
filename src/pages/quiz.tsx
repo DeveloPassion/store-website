@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -171,7 +172,7 @@ const QuizPage: React.FC = () => {
             title: 'Product Quiz - Find Your Perfect Match - Knowledge Forge',
             description:
                 'Answer a few questions to get personalized product recommendations based on your goals, experience level, and learning style.',
-            url: 'https://store.dsebastien.net/quiz'
+            url: `${STORE_ORIGIN}/quiz`
         })
     }, [])
 

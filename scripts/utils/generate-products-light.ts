@@ -19,6 +19,7 @@
  * copy, so downstream value claims stay in sync as tiers gain products.
  */
 
+import { STORE_ORIGIN } from '../../src/lib/store-origin.js'
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
@@ -31,7 +32,7 @@ const SRC = join(__dirname, '../../src/data/products.json')
 const OUT_DIR = join(__dirname, '../../dist')
 const OUT = join(OUT_DIR, 'products-light.json')
 
-const STORE_URL = 'https://store.dsebastien.net'
+const STORE_URL = STORE_ORIGIN
 
 if (!existsSync(SRC)) {
     console.error(
@@ -245,7 +246,7 @@ const light: LightProduct[] = products
 if (!existsSync(OUT_DIR)) mkdirSync(OUT_DIR, { recursive: true })
 
 const payload = {
-    $schema: 'https://store.dsebastien.net/products-light.schema.json',
+    $schema: `${STORE_ORIGIN}/products-light.schema.json`,
     generatedAt: new Date().toISOString(),
     count: light.length,
     products: light

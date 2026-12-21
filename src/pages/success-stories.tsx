@@ -1,3 +1,4 @@
+import { STORE_ORIGIN } from '@/lib/store-origin'
 import { useMemo, useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -70,7 +71,7 @@ const SuccessStoriesPage: React.FC = () => {
             title: 'Success Stories - Knowledge Forge',
             description:
                 'Real stories from real customers. See how knowledge workers transformed their productivity and workflows.',
-            url: 'https://store.dsebastien.net/success-stories'
+            url: `${STORE_ORIGIN}/success-stories`
         })
     }, [])
 

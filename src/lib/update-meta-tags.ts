@@ -2,6 +2,8 @@
  * Utility functions for updating HTML meta tags
  */
 
+import { STORE_ORIGIN } from './store-origin'
+
 export interface MetaTagsConfig {
     title: string
     description: string
@@ -15,7 +17,7 @@ export interface MetaTagsConfig {
  */
 export function updateAllMetaTags(config: MetaTagsConfig): void {
     const { title, description, url, image } = config
-    const defaultImage = 'https://store.dsebastien.net/assets/images/social-card.png'
+    const defaultImage = `${STORE_ORIGIN}/assets/images/social-card.png`
     const imageUrl = image || defaultImage
 
     // Update document title

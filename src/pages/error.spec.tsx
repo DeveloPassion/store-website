@@ -298,14 +298,14 @@ describe('ErrorPage Component', () => {
     it('should set correct og:url', () => {
         renderWithRouter(<ErrorPage />)
         const ogUrl = document.querySelector('meta[property="og:url"]')
-        expect(ogUrl?.getAttribute('content')).toBe('https://store.dsebastien.net/error')
+        expect(ogUrl?.getAttribute('content')).toBe('https://www.store.dsebastien.net/error')
     })
 
     it('should set correct og:image', () => {
         renderWithRouter(<ErrorPage />)
         const ogImage = document.querySelector('meta[property="og:image"]')
         expect(ogImage?.getAttribute('content')).toBe(
-            'https://store.dsebastien.net/assets/images/social-card.png'
+            'https://www.store.dsebastien.net/assets/images/social-card.png'
         )
     })
 
