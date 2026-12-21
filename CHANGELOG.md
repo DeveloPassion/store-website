@@ -1,3 +1,8 @@
+## [1.90.1](https://github.com/DeveloPassion/store-website/compare/1.90.0...1.90.1) (2026-12-21)
+
+### Bug Fixes
+
+* **website:** knowledge worker kit inclusions, bonus delivery and the beginners course ([856cdfb](https://github.com/DeveloPassion/store-website/commit/856cdfb9e3072cdd4039bdb1ece0fcec9a74956e))
 ## [1.90.0](https://github.com/DeveloPassion/store-website/compare/1.89.0...1.90.0) (2026-12-19)
 
 ### Features
