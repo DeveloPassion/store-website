@@ -1,3 +1,8 @@
+## [1.91.1](https://github.com/DeveloPassion/store-website/compare/1.91.0...1.91.1) (2026-12-21)
+
+### Bug Fixes
+
+* **website:** use one store host, www.store.dsebastien.net, in every generated URL ([10a458a](https://github.com/DeveloPassion/store-website/commit/10a458a5e096992b7d86cdf76b5e4abde5123af8)), closes [#283](https://github.com/DeveloPassion/store-website/issues/283)
 ## [1.91.0](https://github.com/DeveloPassion/store-website/compare/1.90.1...1.91.0) (2026-12-21)
 
 ### Features
