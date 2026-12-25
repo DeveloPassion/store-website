@@ -95,7 +95,7 @@
         "react-dom": "19.2.3",
         "react-icons": "5.5.0",
         "react-markdown": "10.1.0",
-        "react-router": "7.12.0",
+        "react-router": "7.18.8",
         "rehype-sanitize": "6.0.0",
         "remark-gfm": "4.0.1",
         "tailwind-merge": "3.4.0"
@@ -121,7 +121,7 @@
         "eslint-plugin-react": "7.37.5",
         "eslint-plugin-react-hooks": "7.0.1",
         "globals": "17.0.0",
-        "happy-dom": "20.0.11",
+        "happy-dom": "21.0.4",
         "husky": "9.1.7",
         "inquirer": "13.2.0",
         "lighthouse": "13.0.1",
