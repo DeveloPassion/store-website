@@ -1,3 +1,8 @@
+## [1.91.4](https://github.com/DeveloPassion/store-website/compare/1.91.3...1.91.4) (2026-12-25)
+
+### Bug Fixes
+
+* **website:** state the update period on the bundle page ([4367b2c](https://github.com/DeveloPassion/store-website/commit/4367b2c44e62696abce5e8ebc9f8a8db9d613f8d))
 ## [1.91.3](https://github.com/DeveloPassion/store-website/compare/1.91.2...1.91.3) (2026-12-25)
 ## [1.91.2](https://github.com/DeveloPassion/store-website/compare/1.91.1...1.91.2) (2026-12-25)
 ## [1.91.1](https://github.com/DeveloPassion/store-website/compare/1.91.0...1.91.1) (2026-12-21)
