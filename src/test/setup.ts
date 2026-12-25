@@ -170,56 +170,8 @@ global.IntersectionObserver = class IntersectionObserver {
     unobserve() {}
 } as unknown as typeof IntersectionObserver
 
-// Mock MutationObserver with functional attribute observation
-global.MutationObserver = class MutationObserver {
-    private callback: MutationCallback
-    private timeoutId: ReturnType<typeof setTimeout> | null = null
-
-    constructor(callback: MutationCallback) {
-        this.callback = callback
-    }
-
-    observe(target: Node, config?: MutationObserverInit) {
-        // For attribute observations on HTMLElement, intercept style.overflow changes
-        if (config?.attributes && target instanceof HTMLElement) {
-            const element = target as HTMLElement
-            const callback = this.callback
-
-            // Watch for style.overflow changes by intercepting the setter
-            const style = element.style
-            let overflowValue = style.overflow
-
-            Object.defineProperty(style, 'overflow', {
-                get: () => overflowValue,
-                set: (value: string) => {
-                    overflowValue = value
-                    // Clear any existing timeout
-                    if (this.timeoutId !== null) {
-                        clearTimeout(this.timeoutId)
-                    }
-                    // Trigger callback asynchronously to mimic real MutationObserver behavior
-                    this.timeoutId = setTimeout(() => {
-                        callback([], {} as unknown as MutationObserver)
-                        this.timeoutId = null
-                    }, 0)
-                },
-                configurable: true
-            })
-        }
-    }
-
-    disconnect() {
-        // Clear any pending timeouts
-        if (this.timeoutId !== null) {
-            clearTimeout(this.timeoutId)
-            this.timeoutId = null
-        }
-    }
-
-    takeRecords(): MutationRecord[] {
-        return []
-    }
-} as unknown as typeof MutationObserver
+// Use the MutationObserver of Happy DOM, so that attribute changes are observed as in a browser
+global.MutationObserver = happyWindow.MutationObserver as unknown as typeof MutationObserver
 
 // Mock scrollTo
 happyWindow.scrollTo = () => {}
