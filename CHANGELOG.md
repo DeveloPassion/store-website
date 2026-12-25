@@ -1,3 +1,4 @@
+## [1.91.2](https://github.com/DeveloPassion/store-website/compare/1.91.1...1.91.2) (2026-12-25)
 ## [1.91.1](https://github.com/DeveloPassion/store-website/compare/1.91.0...1.91.1) (2026-12-21)
 
 ### Bug Fixes
