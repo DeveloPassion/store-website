@@ -1,3 +1,8 @@
+## [1.91.5](https://github.com/DeveloPassion/store-website/compare/1.91.4...1.91.5) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update react-router and happy-dom to patched versions ([ca58eb0](https://github.com/DeveloPassion/store-website/commit/ca58eb0209a3ce80858e3553a61b708586d8a2d0))
 ## [1.91.4](https://github.com/DeveloPassion/store-website/compare/1.91.3...1.91.4) (2026-12-25)
 
 ### Bug Fixes
