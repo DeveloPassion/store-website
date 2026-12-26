@@ -1,3 +1,8 @@
+## [1.92.0](https://github.com/DeveloPassion/store-website/compare/1.91.6...1.92.0) (2026-12-26)
+
+### Features
+
+* **website:** tell buyers where to find what they bought, and give 30 days to refund everywhere ([b9da98b](https://github.com/DeveloPassion/store-website/commit/b9da98b236222130a37ea763889d4f8a533989c2))
 ## [1.91.6](https://github.com/DeveloPassion/store-website/compare/1.91.5...1.91.6) (2026-12-26)
 ## [1.91.5](https://github.com/DeveloPassion/store-website/compare/1.91.4...1.91.5) (2026-12-25)
 
