@@ -24,7 +24,7 @@
             "name": "Book",
             "price": 29,
             "priceDisplay": "€29",
-            "description": "The ebook: a 254-page PDF and an EPUB, with a \"Try this\" exercise in every chapter and free updates for the whole 2026 edition (all 1.x versions)",
+            "description": "The ebook: a 250-page PDF and an EPUB, with a \"Try this\" exercise in every chapter and free updates for the whole 2026 edition (all 1.x versions)",
             "gumroadUrl": "https://developassion.gumroad.com/l/obsidian-search-handbook?option=bngGH2U6SYxTp6OiN2aGmQ%3D%3D",
             "gumroadVariantId": null,
             "paymentFrequency": null,
@@ -49,7 +49,7 @@
     "contents": [
         "**Complete edition: the Findability Starter Pack**: 5 note templates, 6 Bases, 35 saved searches, `ripgrep` and `fzf` scripts, a `qmd` configuration and an `AGENTS.md` snippet. A small starter set, not the Obsidian Starter Kit",
         "**Complete edition: 6 worksheets**: the 20-query test, the 30-day makeover tracker, the LATCH audit, the capture-time checklist, a search log and a resurfacing routine",
-        "**254 pages (PDF)**, plus an EPUB, 2026 edition, with free updates for the whole 2026 edition (all 1.x versions); written and checked against Obsidian 1.14",
+        "**More than 250 pages (PDF)**, plus an EPUB, 2026 edition, with free updates for the whole 2026 edition (all 1.x versions); written and checked against Obsidian 1.16",
         "**12 chapters with exercises**: note design, vault structure, built-in search, navigation, plugins, the terminal, AI search and resurfacing",
         "**A foreword and a chapter on how to use the book**, so you know where to start",
         "**A FAQ with 38 questions**, merged from the whole series",

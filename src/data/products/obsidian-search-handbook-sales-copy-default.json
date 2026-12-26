@@ -29,7 +29,7 @@
             "**AI search that you can measure**: a 20-query test, a `qmd` and MCP setup, and the risks",
             "**Exercises in every chapter**, so you apply it instead of only reading it"
         ],
-        "description": "The Obsidian Search Handbook is a 254-page ebook (PDF, plus EPUB) on finding the notes you already wrote. All of its text is free on my blog, as a series released over two and a half weeks. The book is that same text assembled into one book, available today, plus a foreword, a \"Try this\" exercise in every chapter, the merged FAQ (38 questions) and the cheat sheet appendix, as an offline PDF and EPUB.\n\nI recommend the **Complete** edition. For €20 more, it adds the Findability Starter Pack (5 note templates, 6 Bases, 35 saved searches, `ripgrep` and `fzf` scripts, a `qmd` configuration and an `AGENTS.md` snippet; a small starter set, not the Obsidian Starter Kit) and 6 printable worksheets.",
+        "description": "The Obsidian Search Handbook is a 250-page ebook (PDF, plus EPUB) on finding the notes you already wrote. All of its text is free on my blog, as a series released over two and a half weeks. The book is that same text assembled into one book, available today, plus a foreword, a \"Try this\" exercise in every chapter, the merged FAQ (38 questions) and the cheat sheet appendix, as an offline PDF and EPUB.\n\nI recommend the **Complete** edition. For €20 more, it adds the Findability Starter Pack (5 note templates, 6 Bases, 35 saved searches, `ripgrep` and `fzf` scripts, a `qmd` configuration and an `AGENTS.md` snippet; a small starter set, not the Obsidian Starter Kit) and 6 printable worksheets.",
         "highlights": [
             "**Complete Edition Recommended**: the Findability Starter Pack and 6 worksheets for €20 more than the Book",
             "**Notes First**: findability is decided when you write a note, so the book starts there",
@@ -74,18 +74,18 @@
             "You don't use Obsidian: some chapters apply to any Markdown vault, but the examples are Obsidian"
         ],
         "trustBadges": [
-            "**254 pages** (PDF), plus EPUB",
+            "**More than 250 pages** (PDF), plus EPUB",
             "**Free updates** for the whole 2026 edition",
             "**30-day money-back guarantee**",
             "**Built from my own vault**"
         ],
         "guarantees": [
             "**30-day money-back guarantee**: reply to your receipt email within 30 days for a full refund",
-            "**Free updates** for the whole 2026 edition (all 1.x versions); written and checked against Obsidian 1.14",
+            "**Free updates** for the whole 2026 edition (all 1.x versions); written and checked against Obsidian 1.16",
             "Built from **the vault I use every day**"
         ],
         "metaTitle": "The Obsidian Search Handbook | Find Any Note When You Need It (2026 edition)",
-        "metaDescription": "A 254-page ebook on finding your notes in Obsidian: note design, vault structure, search operators, Bases, the terminal and AI search. Book or Complete edition.",
+        "metaDescription": "A 250-page ebook on finding your notes in Obsidian: note design, vault structure, search operators, Bases, the terminal and AI search. Book or Complete edition.",
         "keywords": [
             "obsidian search",
             "obsidian search operators",
