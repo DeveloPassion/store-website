@@ -108,11 +108,37 @@
             "additionalText": null
         },
         {
+            "id": "find-my-purchase",
+            "question": "Where do I find what I bought?",
+            "answer": "Everything you buy here or on Gumroad is in your [Gumroad library](https://gumroad.com/library), under the email you used at checkout (your receipt email links to it too). One exception: the Obsidian Starter Kit and the Obsidian Starter Course that come with the Knowledge Worker Kit are in the Knowii Community, and I send you the invitation myself, within 24 to 48 hours. If you subscribed on knowii.net, your bonuses are inside Knowii. To see where to start with each product, go to [learn.knowii.net](https://learn.knowii.net).",
+            "icon": "FaBook",
+            "order": 4,
+            "style": "default",
+            "features": null,
+            "steps": null,
+            "bullets": null,
+            "links": [
+                {
+                    "label": "Read the Help Page",
+                    "url": "https://learn.knowii.net/help",
+                    "external": true,
+                    "primary": true
+                },
+                {
+                    "label": "Open Gumroad Library",
+                    "url": "https://gumroad.com/library",
+                    "external": true,
+                    "primary": false
+                }
+            ],
+            "additionalText": null
+        },
+        {
             "id": "payment-security",
             "question": "Is my payment information secure?",
             "answer": "Absolutely. Your payment information is handled exclusively by Gumroad, Stripe, and PayPal - never by this website. These platforms use:",
             "icon": "FaLock",
-            "order": 4,
+            "order": 5,
             "style": "default",
             "features": null,
             "steps": null,
@@ -131,7 +157,7 @@
             "question": "Do I need a Gumroad account?",
             "answer": "No, you don't need to create a Gumroad account to make a purchase. However, creating a free Gumroad account offers several benefits:",
             "icon": "FaQuestionCircle",
-            "order": 5,
+            "order": 6,
             "style": "default",
             "features": null,
             "steps": null,
@@ -150,7 +176,7 @@
             "question": "Why do ratings and testimonials differ from Gumroad?",
             "answer": "You might notice that the number of ratings, stars, or testimonials shown on this website doesn't always match what appears on Gumroad. This is completely normal and here's why:",
             "icon": "FaStar",
-            "order": 6,
+            "order": 7,
             "style": "default",
             "features": null,
             "steps": null,
@@ -167,7 +193,7 @@
             "question": "What about refunds and guarantees?",
             "answer": "All products come with a 30-day money-back guarantee. If you're not satisfied with your purchase for any reason, simply contact me within 30 days and I'll process a full refund through Gumroad.",
             "icon": null,
-            "order": 7,
+            "order": 8,
             "style": "highlight",
             "features": null,
             "steps": null,
@@ -180,7 +206,7 @@
             "question": "What if I bought something by mistake?",
             "answer": "Mistakes happen, and I'm happy to help sort things out:",
             "icon": "FaUndo",
-            "order": 8,
+            "order": 9,
             "style": "default",
             "features": [
                 {
@@ -204,7 +230,7 @@
             "question": "I'm a student with limited financial means. Can I still access your products?",
             "answer": "Absolutely! I believe knowledge should be accessible to everyone, especially students who are investing in their future. If you're a student or facing financial constraints, please reach out to me directly.",
             "icon": "FaGraduationCap",
-            "order": 9,
+            "order": 10,
             "style": "default",
             "features": null,
             "steps": null,
@@ -224,7 +250,7 @@
             "question": "How do I change or cancel my subscription?",
             "answer": "All subscription management is handled through your Gumroad account. There are two ways to cancel:",
             "icon": "FaSync",
-            "order": 10,
+            "order": 11,
             "style": "default",
             "features": [
                 {
@@ -259,7 +285,7 @@
             "question": "How do I leave a rating or review?",
             "answer": "Your feedback helps other customers make informed decisions and helps me improve my products. Leaving a rating or review is simple:",
             "icon": "FaStar",
-            "order": 11,
+            "order": 12,
             "style": "default",
             "features": null,
             "steps": [
