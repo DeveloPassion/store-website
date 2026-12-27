@@ -14,7 +14,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 const BASE_URL = STORE_ORIGIN
 const FEED_TITLE = 'Knowledge Forge by dSebastien'
 const FEED_DESCRIPTION =
-    'Courses, Systems & Tools for Knowledge Workers and Creators. Build your personal knowledge system and boost your productivity.'
+    'Courses, kits and tools to make AI agents work for you, with your notes as the reason they work so well. By Sébastien Dubois.'
 const FEED_LANGUAGE = 'en-us'
 const FEED_AUTHOR = 'Sébastien Dubois'
 const FEED_EMAIL = 'sebastien@dsebastien.net'
