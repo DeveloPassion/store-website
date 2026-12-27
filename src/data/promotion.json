@@ -1,10 +1,13 @@
 {
-    "bannerBehavior": "NEVER",
-    "promoText": "No active promotion",
+    "bannerBehavior": "PROMOTIONS",
+    "promoText": "🎉 New Year sale: 30% off the Obsidian Starter Kit, my courses and the full bundle until Friday 15 January, 23:59 CET, with the code",
     "promoLink": null,
     "promoLinkText": null,
-    "discountCode": null,
-    "promotionStart": null,
-    "promotionEnd": null,
-    "excludedProducts": []
+    "discountCode": "NewYear2027",
+    "promotionStart": "2027-01-01T23:00:00Z",
+    "promotionEnd": "2027-01-15T22:59:00Z",
+    "excludedProducts": [
+        { "productId": "pkm-coaching", "variantIds": null },
+        { "productId": "knowii-community", "variantIds": ["explorer", "knowledge-builder"] }
+    ]
 }
