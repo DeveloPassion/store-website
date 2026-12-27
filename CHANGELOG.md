@@ -1,3 +1,8 @@
+## [1.93.0](https://github.com/DeveloPassion/store-website/compare/1.92.0...1.93.0) (2026-12-27)
+
+### Features
+
+* **website:** describe the store AI first, with your notes as the reason it works ([b4f20f4](https://github.com/DeveloPassion/store-website/commit/b4f20f420cc4983ce1e0a791f8977696292d1fba))
 ## [1.92.0](https://github.com/DeveloPassion/store-website/compare/1.91.6...1.92.0) (2026-12-26)
 
 ### Features
