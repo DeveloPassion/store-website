@@ -1,3 +1,8 @@
+## [1.93.1](https://github.com/DeveloPassion/store-website/compare/1.93.0...1.93.1) (2026-12-30)
+
+### Bug Fixes
+
+* **website:** say that the obsidian search handbook is sold separately from knowledge master ([c24363d](https://github.com/DeveloPassion/store-website/commit/c24363d61106781d78acd81ab243987a67c4310b))
 ## [1.93.0](https://github.com/DeveloPassion/store-website/compare/1.92.0...1.93.0) (2026-12-27)
 
 ### Features
