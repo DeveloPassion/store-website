@@ -1,3 +1,8 @@
+## [1.93.2](https://github.com/DeveloPassion/store-website/compare/1.93.1...1.93.2) (2026-12-30)
+
+### Bug Fixes
+
+* **website:** say on the knowledge worker kit page that updates depend on each product ([7998e03](https://github.com/DeveloPassion/store-website/commit/7998e030cfcbb29f4faea42ea379b60a693b5270))
 ## [1.93.1](https://github.com/DeveloPassion/store-website/compare/1.93.0...1.93.1) (2026-12-30)
 
 ### Bug Fixes
