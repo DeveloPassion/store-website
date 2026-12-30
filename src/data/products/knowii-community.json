@@ -25,7 +25,7 @@
         "**Flagship Offer**: Everything keeps growing; join now, get everything added later",
         "**All Tiers**: Private community, live events, expert access, monthly challenges, 4K+ concept knowledge base, [~10K published notes](https://notes.dsebastien.net/)",
         "**Knowledge Builder**: Access to premium spaces + Regular Workshops & Deep Dives",
-        "**Knowledge Master**: Exclusive events (e.g., AMAs, group coaching, masterminds, etc). On the yearly and two-year plans: ALL past & future courses, products and tools. Best value for serious knowledge workers"
+        "**Knowledge Master**: Exclusive events (e.g., AMAs, group coaching, masterminds, etc). On the yearly and two-year plans: ALL past & future courses, plus most products and tools. The Obsidian Search Handbook is sold separately. Best value for serious knowledge workers"
     ],
     "featured": true,
     "bestValue": true,
@@ -80,7 +80,7 @@
             "name": "Knowledge Master",
             "price": 119.99,
             "priceDisplay": "€119.99/quarter",
-            "description": "Everything in Knowledge Builder, PLUS: Exclusive events (AMAs, group coaching, masterminds). **On the yearly and two-year plans:** **All Courses** ([KM for Beginners](/product/knowledge-management-for-beginners), [Obsidian Course](/product/obsidian-starter-course) + future), **All Tools** ([Knowledge Worker Kit](/product/knowledge-worker-kit), [Obsidian Starter Kit](/product/obsidian-starter-kit), [AI Ghostwriter Guide](/product/ai-ghostwriter-guide) + future), the free [PKM Library](/product/pkm-library), Implementation Support, Experimental Content. **${computed.includedValue|floor:50|currency:0}+ value included with the yearly and two-year plans!**",
+            "description": "Everything in Knowledge Builder, PLUS: Exclusive events (AMAs, group coaching, masterminds). **On the yearly and two-year plans:** **All Courses** ([KM for Beginners](/product/knowledge-management-for-beginners), [Obsidian Course](/product/obsidian-starter-course) + future), **Tools** ([Knowledge Worker Kit](/product/knowledge-worker-kit), [Obsidian Starter Kit](/product/obsidian-starter-kit), [AI Ghostwriter Guide](/product/ai-ghostwriter-guide) + future), the free [PKM Library](/product/pkm-library), Implementation Support, Experimental Content. The Obsidian Search Handbook is sold separately. **${computed.includedValue|floor:50|currency:0}+ value included with the yearly and two-year plans!**",
             "gumroadUrl": "https://developassion.gumroad.com/l/knowii?option=NQw4Qu4xyj-5TPRpbbkOAQ%3D%3D",
             "gumroadVariantId": "knowledge-master",
             "paymentFrequency": "quarterly",
