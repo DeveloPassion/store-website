@@ -1,3 +1,9 @@
+## [1.94.0](https://github.com/DeveloPassion/store-website/compare/1.93.2...1.94.0) (2026-12-31)
+
+### Features
+
+* **website:** add Peter Kalantzis testimonial for Obsidian Starter Kit ([ad5731f](https://github.com/DeveloPassion/store-website/commit/ad5731f61087acedf2003f476f08cc40ea14d704))
+* **website:** add Terry Carson testimonial for Obsidian Starter Kit ([d0b467c](https://github.com/DeveloPassion/store-website/commit/d0b467c75bf8cfc27a5c04578800957b2b0816da))
 ## [1.93.2](https://github.com/DeveloPassion/store-website/compare/1.93.1...1.93.2) (2026-12-30)
 
 ### Bug Fixes
