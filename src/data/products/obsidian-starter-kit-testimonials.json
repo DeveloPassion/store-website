@@ -699,8 +699,20 @@
         {
             "id": "testimonial-59",
             "author": "Sean McQuilling",
+            "role": null,
+            "company": null,
+            "avatarUrl": null,
+            "twitterHandle": null,
+            "twitterUrl": null,
+            "sourceUrl": null,
             "quote": "I run my Cybersec notes (CTI, threat hunting, AISecOps) in Obsidian, and the Starter Kit gave me the structure to keep it all organized originally (waaay back in 2022). With the 6.0 release, the agentic hooks are making my note-taking life easy peasy. Thanks Sébastien for helping make sense of Obsidian and PKM for all of us.",
-            "featured": true,
+            "featured": true
+        },
+        {
+            "id": "testimonial-60",
+            "author": "Terry Carson",
+            "quote": "Great work on this... Thanks",
+            "featured": false,
             "role": null,
             "company": null,
             "avatarUrl": null,
