@@ -711,8 +711,20 @@
         {
             "id": "testimonial-60",
             "author": "Terry Carson",
+            "role": null,
+            "company": null,
+            "avatarUrl": null,
+            "twitterHandle": null,
+            "twitterUrl": null,
+            "sourceUrl": null,
             "quote": "Great work on this... Thanks",
-            "featured": false,
+            "featured": false
+        },
+        {
+            "id": "testimonial-61",
+            "author": "Peter Kalantzis",
+            "quote": "OSK has not only been inspirational, it has created a way for me to see myself clearer. Something Obsidian or a standard PKM cannot do alone.",
+            "featured": true,
             "role": null,
             "company": null,
             "avatarUrl": null,
