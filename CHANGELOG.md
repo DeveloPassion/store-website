@@ -1,3 +1,8 @@
+## [1.95.0](https://github.com/DeveloPassion/store-website/compare/1.94.0...1.95.0) (2027-01-02)
+
+### Features
+
+* **website:** switch on the New Year sale banner from 2 to 15 January 2027 ([dd7f85b](https://github.com/DeveloPassion/store-website/commit/dd7f85bc95dd53045505b39eaf409e3c840115c1))
 ## [1.94.0](https://github.com/DeveloPassion/store-website/compare/1.93.2...1.94.0) (2026-12-31)
 
 ### Features
